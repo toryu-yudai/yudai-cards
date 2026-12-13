@@ -1,0 +1,9 @@
+{
+  "padrao": "japones",
+  "packs": [
+    {
+      "id": "japones",
+      "caminho": "packs/japones/"
+    }
+  ]
+}

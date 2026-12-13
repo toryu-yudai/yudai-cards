@@ -1,0 +1,41 @@
+{
+  "id": "japones",
+  "nome": "Japonês",
+  "idioma": "ja",
+  "versao": 1,
+  "descricao": "Baralho do 橙竜さま: kana, vocabulário, conversação e kanji do N5.",
+  "rotulos": {
+    "frente": "Escrita",
+    "leitura": "Leitura",
+    "romaji": "Romaji",
+    "traducao": "Tradução",
+    "extra": "Exemplo"
+  },
+  "modos": {
+    "estudo": true,
+    "reforco": true,
+    "conversacao": true,
+    "kanji": true
+  },
+  "nomesModos": {
+    "estudo": "Estudo",
+    "reforco": "Reforço",
+    "conversacao": "Conversação",
+    "kanji": "Kanji (N5)"
+  },
+  "arquivos": {
+    "cards": "cards.json",
+    "frases": "frases.json",
+    "kanji": "kanji.json"
+  },
+  "campos": {
+    "id": "id",
+    "grupo": "deck",
+    "frente": "front",
+    "leitura": "kana",
+    "romaji": "romaji",
+    "traducao": "pt",
+    "extra": "example"
+  },
+  "classeFonte": "jp"
+}

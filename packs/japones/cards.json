@@ -1,0 +1,1848 @@
+[
+ {
+  "id": "h-a",
+  "deck": "Hiragana",
+  "front": "あ",
+  "kana": "あ",
+  "romaji": "a",
+  "pt": "a"
+ },
+ {
+  "id": "h-i",
+  "deck": "Hiragana",
+  "front": "い",
+  "kana": "い",
+  "romaji": "i",
+  "pt": "i"
+ },
+ {
+  "id": "h-u",
+  "deck": "Hiragana",
+  "front": "う",
+  "kana": "う",
+  "romaji": "u",
+  "pt": "u"
+ },
+ {
+  "id": "h-e",
+  "deck": "Hiragana",
+  "front": "え",
+  "kana": "え",
+  "romaji": "e",
+  "pt": "e"
+ },
+ {
+  "id": "h-o",
+  "deck": "Hiragana",
+  "front": "お",
+  "kana": "お",
+  "romaji": "o",
+  "pt": "o"
+ },
+ {
+  "id": "h-ka",
+  "deck": "Hiragana",
+  "front": "か",
+  "kana": "か",
+  "romaji": "ka",
+  "pt": "ka"
+ },
+ {
+  "id": "h-ki",
+  "deck": "Hiragana",
+  "front": "き",
+  "kana": "き",
+  "romaji": "ki",
+  "pt": "ki"
+ },
+ {
+  "id": "h-ku",
+  "deck": "Hiragana",
+  "front": "く",
+  "kana": "く",
+  "romaji": "ku",
+  "pt": "ku"
+ },
+ {
+  "id": "h-ke",
+  "deck": "Hiragana",
+  "front": "け",
+  "kana": "け",
+  "romaji": "ke",
+  "pt": "ke"
+ },
+ {
+  "id": "h-ko",
+  "deck": "Hiragana",
+  "front": "こ",
+  "kana": "こ",
+  "romaji": "ko",
+  "pt": "ko"
+ },
+ {
+  "id": "h-sa",
+  "deck": "Hiragana",
+  "front": "さ",
+  "kana": "さ",
+  "romaji": "sa",
+  "pt": "sa"
+ },
+ {
+  "id": "h-shi",
+  "deck": "Hiragana",
+  "front": "し",
+  "kana": "し",
+  "romaji": "shi",
+  "pt": "shi"
+ },
+ {
+  "id": "h-su",
+  "deck": "Hiragana",
+  "front": "す",
+  "kana": "す",
+  "romaji": "su",
+  "pt": "su"
+ },
+ {
+  "id": "h-se",
+  "deck": "Hiragana",
+  "front": "せ",
+  "kana": "せ",
+  "romaji": "se",
+  "pt": "se"
+ },
+ {
+  "id": "h-so",
+  "deck": "Hiragana",
+  "front": "そ",
+  "kana": "そ",
+  "romaji": "so",
+  "pt": "so"
+ },
+ {
+  "id": "h-ta",
+  "deck": "Hiragana",
+  "front": "た",
+  "kana": "た",
+  "romaji": "ta",
+  "pt": "ta"
+ },
+ {
+  "id": "h-chi",
+  "deck": "Hiragana",
+  "front": "ち",
+  "kana": "ち",
+  "romaji": "chi",
+  "pt": "chi"
+ },
+ {
+  "id": "h-tsu",
+  "deck": "Hiragana",
+  "front": "つ",
+  "kana": "つ",
+  "romaji": "tsu",
+  "pt": "tsu"
+ },
+ {
+  "id": "h-te",
+  "deck": "Hiragana",
+  "front": "て",
+  "kana": "て",
+  "romaji": "te",
+  "pt": "te"
+ },
+ {
+  "id": "h-to",
+  "deck": "Hiragana",
+  "front": "と",
+  "kana": "と",
+  "romaji": "to",
+  "pt": "to"
+ },
+ {
+  "id": "h-na",
+  "deck": "Hiragana",
+  "front": "な",
+  "kana": "な",
+  "romaji": "na",
+  "pt": "na"
+ },
+ {
+  "id": "h-ni",
+  "deck": "Hiragana",
+  "front": "に",
+  "kana": "に",
+  "romaji": "ni",
+  "pt": "ni"
+ },
+ {
+  "id": "h-nu",
+  "deck": "Hiragana",
+  "front": "ぬ",
+  "kana": "ぬ",
+  "romaji": "nu",
+  "pt": "nu"
+ },
+ {
+  "id": "h-ne",
+  "deck": "Hiragana",
+  "front": "ね",
+  "kana": "ね",
+  "romaji": "ne",
+  "pt": "ne"
+ },
+ {
+  "id": "h-no",
+  "deck": "Hiragana",
+  "front": "の",
+  "kana": "の",
+  "romaji": "no",
+  "pt": "no"
+ },
+ {
+  "id": "h-ha",
+  "deck": "Hiragana",
+  "front": "は",
+  "kana": "は",
+  "romaji": "ha",
+  "pt": "ha"
+ },
+ {
+  "id": "h-hi",
+  "deck": "Hiragana",
+  "front": "ひ",
+  "kana": "ひ",
+  "romaji": "hi",
+  "pt": "hi"
+ },
+ {
+  "id": "h-fu",
+  "deck": "Hiragana",
+  "front": "ふ",
+  "kana": "ふ",
+  "romaji": "fu",
+  "pt": "fu"
+ },
+ {
+  "id": "h-he",
+  "deck": "Hiragana",
+  "front": "へ",
+  "kana": "へ",
+  "romaji": "he",
+  "pt": "he"
+ },
+ {
+  "id": "h-ho",
+  "deck": "Hiragana",
+  "front": "ほ",
+  "kana": "ほ",
+  "romaji": "ho",
+  "pt": "ho"
+ },
+ {
+  "id": "h-ma",
+  "deck": "Hiragana",
+  "front": "ま",
+  "kana": "ま",
+  "romaji": "ma",
+  "pt": "ma"
+ },
+ {
+  "id": "h-mi",
+  "deck": "Hiragana",
+  "front": "み",
+  "kana": "み",
+  "romaji": "mi",
+  "pt": "mi"
+ },
+ {
+  "id": "h-mu",
+  "deck": "Hiragana",
+  "front": "む",
+  "kana": "む",
+  "romaji": "mu",
+  "pt": "mu"
+ },
+ {
+  "id": "h-me",
+  "deck": "Hiragana",
+  "front": "め",
+  "kana": "め",
+  "romaji": "me",
+  "pt": "me"
+ },
+ {
+  "id": "h-mo",
+  "deck": "Hiragana",
+  "front": "も",
+  "kana": "も",
+  "romaji": "mo",
+  "pt": "mo"
+ },
+ {
+  "id": "h-ya",
+  "deck": "Hiragana",
+  "front": "や",
+  "kana": "や",
+  "romaji": "ya",
+  "pt": "ya"
+ },
+ {
+  "id": "h-yu",
+  "deck": "Hiragana",
+  "front": "ゆ",
+  "kana": "ゆ",
+  "romaji": "yu",
+  "pt": "yu"
+ },
+ {
+  "id": "h-yo",
+  "deck": "Hiragana",
+  "front": "よ",
+  "kana": "よ",
+  "romaji": "yo",
+  "pt": "yo"
+ },
+ {
+  "id": "h-ra",
+  "deck": "Hiragana",
+  "front": "ら",
+  "kana": "ら",
+  "romaji": "ra",
+  "pt": "ra"
+ },
+ {
+  "id": "h-ri",
+  "deck": "Hiragana",
+  "front": "り",
+  "kana": "り",
+  "romaji": "ri",
+  "pt": "ri"
+ },
+ {
+  "id": "h-ru",
+  "deck": "Hiragana",
+  "front": "る",
+  "kana": "る",
+  "romaji": "ru",
+  "pt": "ru"
+ },
+ {
+  "id": "h-re",
+  "deck": "Hiragana",
+  "front": "れ",
+  "kana": "れ",
+  "romaji": "re",
+  "pt": "re"
+ },
+ {
+  "id": "h-ro",
+  "deck": "Hiragana",
+  "front": "ろ",
+  "kana": "ろ",
+  "romaji": "ro",
+  "pt": "ro"
+ },
+ {
+  "id": "h-wa",
+  "deck": "Hiragana",
+  "front": "わ",
+  "kana": "わ",
+  "romaji": "wa",
+  "pt": "wa"
+ },
+ {
+  "id": "h-wo",
+  "deck": "Hiragana",
+  "front": "を",
+  "kana": "を",
+  "romaji": "wo",
+  "pt": "wo (soa como o)"
+ },
+ {
+  "id": "h-n",
+  "deck": "Hiragana",
+  "front": "ん",
+  "kana": "ん",
+  "romaji": "n",
+  "pt": "n"
+ },
+ {
+  "id": "k-a",
+  "deck": "Katakana",
+  "front": "ア",
+  "kana": "ア",
+  "romaji": "a",
+  "pt": "a"
+ },
+ {
+  "id": "k-i",
+  "deck": "Katakana",
+  "front": "イ",
+  "kana": "イ",
+  "romaji": "i",
+  "pt": "i"
+ },
+ {
+  "id": "k-u",
+  "deck": "Katakana",
+  "front": "ウ",
+  "kana": "ウ",
+  "romaji": "u",
+  "pt": "u"
+ },
+ {
+  "id": "k-e",
+  "deck": "Katakana",
+  "front": "エ",
+  "kana": "エ",
+  "romaji": "e",
+  "pt": "e"
+ },
+ {
+  "id": "k-o",
+  "deck": "Katakana",
+  "front": "オ",
+  "kana": "オ",
+  "romaji": "o",
+  "pt": "o"
+ },
+ {
+  "id": "k-ka",
+  "deck": "Katakana",
+  "front": "カ",
+  "kana": "カ",
+  "romaji": "ka",
+  "pt": "ka"
+ },
+ {
+  "id": "k-ki",
+  "deck": "Katakana",
+  "front": "キ",
+  "kana": "キ",
+  "romaji": "ki",
+  "pt": "ki"
+ },
+ {
+  "id": "k-ku",
+  "deck": "Katakana",
+  "front": "ク",
+  "kana": "ク",
+  "romaji": "ku",
+  "pt": "ku"
+ },
+ {
+  "id": "k-ke",
+  "deck": "Katakana",
+  "front": "ケ",
+  "kana": "ケ",
+  "romaji": "ke",
+  "pt": "ke"
+ },
+ {
+  "id": "k-ko",
+  "deck": "Katakana",
+  "front": "コ",
+  "kana": "コ",
+  "romaji": "ko",
+  "pt": "ko"
+ },
+ {
+  "id": "k-sa",
+  "deck": "Katakana",
+  "front": "サ",
+  "kana": "サ",
+  "romaji": "sa",
+  "pt": "sa"
+ },
+ {
+  "id": "k-shi",
+  "deck": "Katakana",
+  "front": "シ",
+  "kana": "シ",
+  "romaji": "shi",
+  "pt": "shi"
+ },
+ {
+  "id": "k-su",
+  "deck": "Katakana",
+  "front": "ス",
+  "kana": "ス",
+  "romaji": "su",
+  "pt": "su"
+ },
+ {
+  "id": "k-se",
+  "deck": "Katakana",
+  "front": "セ",
+  "kana": "セ",
+  "romaji": "se",
+  "pt": "se"
+ },
+ {
+  "id": "k-so",
+  "deck": "Katakana",
+  "front": "ソ",
+  "kana": "ソ",
+  "romaji": "so",
+  "pt": "so"
+ },
+ {
+  "id": "k-ta",
+  "deck": "Katakana",
+  "front": "タ",
+  "kana": "タ",
+  "romaji": "ta",
+  "pt": "ta"
+ },
+ {
+  "id": "k-chi",
+  "deck": "Katakana",
+  "front": "チ",
+  "kana": "チ",
+  "romaji": "chi",
+  "pt": "chi"
+ },
+ {
+  "id": "k-tsu",
+  "deck": "Katakana",
+  "front": "ツ",
+  "kana": "ツ",
+  "romaji": "tsu",
+  "pt": "tsu"
+ },
+ {
+  "id": "k-te",
+  "deck": "Katakana",
+  "front": "テ",
+  "kana": "テ",
+  "romaji": "te",
+  "pt": "te"
+ },
+ {
+  "id": "k-to",
+  "deck": "Katakana",
+  "front": "ト",
+  "kana": "ト",
+  "romaji": "to",
+  "pt": "to"
+ },
+ {
+  "id": "k-na",
+  "deck": "Katakana",
+  "front": "ナ",
+  "kana": "ナ",
+  "romaji": "na",
+  "pt": "na"
+ },
+ {
+  "id": "k-ni",
+  "deck": "Katakana",
+  "front": "ニ",
+  "kana": "ニ",
+  "romaji": "ni",
+  "pt": "ni"
+ },
+ {
+  "id": "k-nu",
+  "deck": "Katakana",
+  "front": "ヌ",
+  "kana": "ヌ",
+  "romaji": "nu",
+  "pt": "nu"
+ },
+ {
+  "id": "k-ne",
+  "deck": "Katakana",
+  "front": "ネ",
+  "kana": "ネ",
+  "romaji": "ne",
+  "pt": "ne"
+ },
+ {
+  "id": "k-no",
+  "deck": "Katakana",
+  "front": "ノ",
+  "kana": "ノ",
+  "romaji": "no",
+  "pt": "no"
+ },
+ {
+  "id": "k-ha",
+  "deck": "Katakana",
+  "front": "ハ",
+  "kana": "ハ",
+  "romaji": "ha",
+  "pt": "ha"
+ },
+ {
+  "id": "k-hi",
+  "deck": "Katakana",
+  "front": "ヒ",
+  "kana": "ヒ",
+  "romaji": "hi",
+  "pt": "hi"
+ },
+ {
+  "id": "k-fu",
+  "deck": "Katakana",
+  "front": "フ",
+  "kana": "フ",
+  "romaji": "fu",
+  "pt": "fu"
+ },
+ {
+  "id": "k-he",
+  "deck": "Katakana",
+  "front": "ヘ",
+  "kana": "ヘ",
+  "romaji": "he",
+  "pt": "he"
+ },
+ {
+  "id": "k-ho",
+  "deck": "Katakana",
+  "front": "ホ",
+  "kana": "ホ",
+  "romaji": "ho",
+  "pt": "ho"
+ },
+ {
+  "id": "k-ma",
+  "deck": "Katakana",
+  "front": "マ",
+  "kana": "マ",
+  "romaji": "ma",
+  "pt": "ma"
+ },
+ {
+  "id": "k-mi",
+  "deck": "Katakana",
+  "front": "ミ",
+  "kana": "ミ",
+  "romaji": "mi",
+  "pt": "mi"
+ },
+ {
+  "id": "k-mu",
+  "deck": "Katakana",
+  "front": "ム",
+  "kana": "ム",
+  "romaji": "mu",
+  "pt": "mu"
+ },
+ {
+  "id": "k-me",
+  "deck": "Katakana",
+  "front": "メ",
+  "kana": "メ",
+  "romaji": "me",
+  "pt": "me"
+ },
+ {
+  "id": "k-mo",
+  "deck": "Katakana",
+  "front": "モ",
+  "kana": "モ",
+  "romaji": "mo",
+  "pt": "mo"
+ },
+ {
+  "id": "k-ya",
+  "deck": "Katakana",
+  "front": "ヤ",
+  "kana": "ヤ",
+  "romaji": "ya",
+  "pt": "ya"
+ },
+ {
+  "id": "k-yu",
+  "deck": "Katakana",
+  "front": "ユ",
+  "kana": "ユ",
+  "romaji": "yu",
+  "pt": "yu"
+ },
+ {
+  "id": "k-yo",
+  "deck": "Katakana",
+  "front": "ヨ",
+  "kana": "ヨ",
+  "romaji": "yo",
+  "pt": "yo"
+ },
+ {
+  "id": "k-ra",
+  "deck": "Katakana",
+  "front": "ラ",
+  "kana": "ラ",
+  "romaji": "ra",
+  "pt": "ra"
+ },
+ {
+  "id": "k-ri",
+  "deck": "Katakana",
+  "front": "リ",
+  "kana": "リ",
+  "romaji": "ri",
+  "pt": "ri"
+ },
+ {
+  "id": "k-ru",
+  "deck": "Katakana",
+  "front": "ル",
+  "kana": "ル",
+  "romaji": "ru",
+  "pt": "ru"
+ },
+ {
+  "id": "k-re",
+  "deck": "Katakana",
+  "front": "レ",
+  "kana": "レ",
+  "romaji": "re",
+  "pt": "re"
+ },
+ {
+  "id": "k-ro",
+  "deck": "Katakana",
+  "front": "ロ",
+  "kana": "ロ",
+  "romaji": "ro",
+  "pt": "ro"
+ },
+ {
+  "id": "k-wa",
+  "deck": "Katakana",
+  "front": "ワ",
+  "kana": "ワ",
+  "romaji": "wa",
+  "pt": "wa"
+ },
+ {
+  "id": "k-wo",
+  "deck": "Katakana",
+  "front": "ヲ",
+  "kana": "ヲ",
+  "romaji": "wo",
+  "pt": "wo (soa como o)"
+ },
+ {
+  "id": "k-n",
+  "deck": "Katakana",
+  "front": "ン",
+  "kana": "ン",
+  "romaji": "n",
+  "pt": "n"
+ },
+ {
+  "id": "e-ohayou",
+  "deck": "Primeiras expressões",
+  "front": "おはよう",
+  "kana": "おはよう",
+  "romaji": "ohayō",
+  "pt": "Bom dia (informal)"
+ },
+ {
+  "id": "e-konnichiwa",
+  "deck": "Primeiras expressões",
+  "front": "こんにちは",
+  "kana": "こんにちは",
+  "romaji": "konnichiwa",
+  "pt": "Olá / Boa tarde"
+ },
+ {
+  "id": "e-konbanwa",
+  "deck": "Primeiras expressões",
+  "front": "こんばんは",
+  "kana": "こんばんは",
+  "romaji": "konbanwa",
+  "pt": "Boa noite (ao encontrar alguém)"
+ },
+ {
+  "id": "e-arigatou",
+  "deck": "Primeiras expressões",
+  "front": "ありがとう",
+  "kana": "ありがとう",
+  "romaji": "arigatō",
+  "pt": "Obrigado (informal)"
+ },
+ {
+  "id": "e-sumimasen",
+  "deck": "Primeiras expressões",
+  "front": "すみません",
+  "kana": "すみません",
+  "romaji": "sumimasen",
+  "pt": "Com licença / Desculpe"
+ },
+ {
+  "id": "e-hai",
+  "deck": "Primeiras expressões",
+  "front": "はい",
+  "kana": "はい",
+  "romaji": "hai",
+  "pt": "Sim"
+ },
+ {
+  "id": "e-iie",
+  "deck": "Primeiras expressões",
+  "front": "いいえ",
+  "kana": "いいえ",
+  "romaji": "iie",
+  "pt": "Não"
+ },
+ {
+  "id": "e-oyasumi",
+  "deck": "Primeiras expressões",
+  "front": "おやすみ",
+  "kana": "おやすみ",
+  "romaji": "oyasumi",
+  "pt": "Boa noite (ao ir dormir, informal)"
+ },
+ {
+  "id": "e-sayounara",
+  "deck": "Primeiras expressões",
+  "front": "さようなら",
+  "kana": "さようなら",
+  "romaji": "sayōnara",
+  "pt": "Adeus"
+ },
+ {
+  "id": "e-yoroshiku",
+  "deck": "Primeiras expressões",
+  "front": "よろしくおねがいします",
+  "kana": "よろしくおねがいします",
+  "romaji": "yoroshiku onegaishimasu",
+  "pt": "Prazer em conhecer / Fico no seu cuidado"
+ },
+ {
+  "id": "e-genki",
+  "deck": "Primeiras expressões",
+  "front": "げんき？",
+  "kana": "げんき",
+  "romaji": "genki?",
+  "pt": "Tudo bem? / Como vai?"
+ },
+ {
+  "id": "e-itadakimasu",
+  "deck": "Primeiras expressões",
+  "front": "いただきます",
+  "kana": "いただきます",
+  "romaji": "itadakimasu",
+  "pt": "Bom apetite (dito antes de comer)"
+ },
+ {
+  "id": "v-benkyou",
+  "deck": "Vocabulário",
+  "front": "べんきょう",
+  "kana": "べんきょう",
+  "romaji": "benkyō",
+  "pt": "estudo",
+  "example": "べんきょうする = estudar"
+ },
+ {
+  "id": "v-nihongo",
+  "deck": "Vocabulário",
+  "front": "にほんご",
+  "kana": "にほんご",
+  "romaji": "nihongo",
+  "pt": "língua japonesa"
+ },
+ {
+  "id": "v-nihongo-no-benkyou",
+  "deck": "Vocabulário",
+  "front": "にほんごのべんきょう",
+  "kana": "にほんごのべんきょう",
+  "romaji": "nihongo no benkyō",
+  "pt": "estudo de japonês",
+  "example": "の = \"de\", posse: o dono vem primeiro"
+ },
+ {
+  "id": "v-ganbatte",
+  "deck": "Vocabulário",
+  "front": "がんばって",
+  "kana": "がんばって",
+  "romaji": "ganbatte",
+  "pt": "força! capricha!"
+ },
+ {
+  "id": "v-wakarimashita",
+  "deck": "Vocabulário",
+  "front": "わかりました",
+  "kana": "わかりました",
+  "romaji": "wakarimashita",
+  "pt": "entendi (formal)",
+  "example": "casual: わかった"
+ },
+ {
+  "id": "v-kyou-no-kibun",
+  "deck": "Vocabulário",
+  "front": "きょうのきぶんは？",
+  "kana": "きょうのきぶんは",
+  "romaji": "kyō no kibun wa?",
+  "pt": "como você está se sentindo hoje?"
+ },
+ {
+  "id": "v-kyou",
+  "deck": "Vocabulário",
+  "front": "きょう",
+  "kana": "きょう",
+  "romaji": "kyō",
+  "pt": "hoje"
+ },
+ {
+  "id": "v-kibun",
+  "deck": "Vocabulário",
+  "front": "きぶん",
+  "kana": "きぶん",
+  "romaji": "kibun",
+  "pt": "humor, como a pessoa se sente"
+ },
+ {
+  "id": "v-genki-desu",
+  "deck": "Vocabulário",
+  "front": "げんきです",
+  "kana": "げんきです",
+  "romaji": "genki desu",
+  "pt": "estou bem, disposto"
+ },
+ {
+  "id": "v-ii-desu",
+  "deck": "Vocabulário",
+  "front": "いいです",
+  "kana": "いいです",
+  "romaji": "ii desu",
+  "pt": "estou bem"
+ },
+ {
+  "id": "v-maa-maa-desu",
+  "deck": "Vocabulário",
+  "front": "まあまあです",
+  "kana": "まあまあです",
+  "romaji": "māmā desu",
+  "pt": "mais ou menos"
+ },
+ {
+  "id": "v-tsukarete-imasu",
+  "deck": "Vocabulário",
+  "front": "つかれています",
+  "kana": "つかれています",
+  "romaji": "tsukarete imasu",
+  "pt": "estou cansado"
+ },
+ {
+  "id": "v-nemui-desu",
+  "deck": "Vocabulário",
+  "front": "ねむいです",
+  "kana": "ねむいです",
+  "romaji": "nemui desu",
+  "pt": "estou com sono"
+ },
+ {
+  "id": "v-ureshii-desu",
+  "deck": "Vocabulário",
+  "front": "うれしいです",
+  "kana": "うれしいです",
+  "romaji": "ureshii desu",
+  "pt": "estou feliz"
+ },
+ {
+  "id": "v-desu",
+  "deck": "Vocabulário",
+  "front": "です",
+  "kana": "です",
+  "romaji": "desu",
+  "pt": "torna a frase educada"
+ },
+ {
+  "id": "v-arekushisu",
+  "deck": "Vocabulário",
+  "front": "アレクシスは？",
+  "kana": "あれくしすは",
+  "romaji": "arekushisu wa?",
+  "pt": "e você, Alexis?"
+ },
+ {
+  "id": "v-taikutsu-desu",
+  "deck": "Vocabulário",
+  "front": "たいくつです",
+  "kana": "たいくつです",
+  "romaji": "taikutsu desu",
+  "pt": "estou entediado"
+ },
+ {
+  "id": "v-hima-desu",
+  "deck": "Vocabulário",
+  "front": "ひまです",
+  "kana": "ひまです",
+  "romaji": "hima desu",
+  "pt": "estou à toa, sem nada pra fazer (soa como tédio)"
+ },
+ {
+  "id": "v-tsumaranai",
+  "deck": "Vocabulário",
+  "front": "つまらない",
+  "kana": "つまらない",
+  "romaji": "tsumaranai",
+  "pt": "chato (de uma coisa)",
+  "example": "このアニメはつまらない"
+ },
+ {
+  "id": "v-choushi-ga-warui",
+  "deck": "Vocabulário",
+  "front": "ちょうしがわるいです",
+  "kana": "ちょうしがわるいです",
+  "romaji": "chōshi ga warui desu",
+  "pt": "não estou muito bem, indisposto",
+  "example": "ちょうし = condição, わるい = ruim"
+ },
+ {
+  "id": "v-darui-desu",
+  "deck": "Vocabulário",
+  "front": "だるいです",
+  "kana": "だるいです",
+  "romaji": "darui desu",
+  "pt": "estou mole, corpo pesado"
+ },
+ {
+  "id": "v-kibun-ga-warui",
+  "deck": "Vocabulário",
+  "front": "きぶんがわるいです",
+  "kana": "きぶんがわるいです",
+  "romaji": "kibun ga warui desu",
+  "pt": "estou passando mal, com enjoo"
+ },
+ {
+  "id": "v-jouzu",
+  "deck": "Vocabulário",
+  "front": "じょうず",
+  "kana": "じょうず",
+  "romaji": "jōzu",
+  "pt": "habilidoso, bom em algo",
+  "example": "じょうず！ = mandou bem!; アイゾンさんはにほんごがじょうずです"
+ },
+ {
+  "id": "v-issho-ni",
+  "deck": "Vocabulário",
+  "front": "いっしょに",
+  "kana": "いっしょに",
+  "romaji": "issho ni",
+  "pt": "juntos"
+ },
+ {
+  "id": "v-issho-ni-benkyou-shimashou",
+  "deck": "Vocabulário",
+  "front": "いっしょにべんきょうしましょう",
+  "kana": "いっしょにべんきょうしましょう",
+  "romaji": "issho ni benkyō shimashō",
+  "pt": "vamos estudar juntos!"
+ },
+ {
+  "id": "v-mashou",
+  "deck": "Vocabulário",
+  "front": "～ましょう",
+  "kana": "ましょう",
+  "romaji": "mashō",
+  "pt": "vamos ~",
+  "example": "たべましょう = vamos comer, いきましょう = vamos lá"
+ },
+ {
+  "id": "v-hai-sou-shimashou",
+  "deck": "Vocabulário",
+  "front": "はい、そうしましょう",
+  "kana": "はい、そうしましょう",
+  "romaji": "hai, sō shimashō",
+  "pt": "sim, vamos fazer isso!"
+ },
+ {
+  "id": "v-nan-desu-ka",
+  "deck": "Vocabulário",
+  "front": "なんですか？",
+  "kana": "なんですか",
+  "romaji": "nan desu ka?",
+  "pt": "o que é?",
+  "example": "なに vira なん antes de です"
+ },
+ {
+  "id": "v-jouzu-tte-nan-desu-ka",
+  "deck": "Vocabulário",
+  "front": "じょうずってなんですか？",
+  "kana": "じょうずってなんですか",
+  "romaji": "jōzu tte nan desu ka?",
+  "pt": "o que significa じょうず?",
+  "example": "って = \"esse tal de ~\", para perguntar o significado"
+ },
+ {
+  "id": "v-choushi-wa-dou",
+  "deck": "Vocabulário",
+  "front": "ちょうしはどう？",
+  "kana": "ちょうしはどう",
+  "romaji": "chōshi wa dō?",
+  "pt": "como você está? como vão as coisas? (casual)"
+ },
+ {
+  "id": "v-choushi-wa-dou-desu-ka",
+  "deck": "Vocabulário",
+  "front": "ちょうしはどうですか？",
+  "kana": "ちょうしはどうですか",
+  "romaji": "chōshi wa dō desu ka?",
+  "pt": "como você está? (educado)"
+ },
+ {
+  "id": "v-choushi-ga-ii-desu",
+  "deck": "Vocabulário",
+  "front": "ちょうしがいいです",
+  "kana": "ちょうしがいいです",
+  "romaji": "chōshi ga ii desu",
+  "pt": "estou bem, em boa forma"
+ },
+ {
+  "id": "v-kyou-wa-choushi-ga-ii",
+  "deck": "Vocabulário",
+  "front": "きょうはちょうしがいい",
+  "kana": "きょうはちょうしがいい",
+  "romaji": "kyō wa chōshi ga ii",
+  "pt": "hoje estou com tudo"
+ },
+ {
+  "id": "v-karada",
+  "deck": "Vocabulário",
+  "front": "からだ",
+  "kana": "からだ",
+  "romaji": "karada",
+  "pt": "corpo"
+ },
+ {
+  "id": "v-karada-no-choushi-ga-warui",
+  "deck": "Vocabulário",
+  "front": "からだのちょうしがわるい",
+  "kana": "からだのちょうしがわるい",
+  "romaji": "karada no chōshi ga warui",
+  "pt": "meu corpo não está legal"
+ },
+ {
+  "id": "v-pasokon-no-choushi-ga-warui",
+  "deck": "Vocabulário",
+  "front": "パソコンのちょうしがわるい",
+  "kana": "ぱそこんのちょうしがわるい",
+  "romaji": "pasokon no chōshi ga warui",
+  "pt": "o computador está dando problema",
+  "example": "パソコン = pasokon, computador"
+ },
+ {
+  "id": "v-ii-choushi",
+  "deck": "Vocabulário",
+  "front": "いいちょうし！",
+  "kana": "いいちょうし",
+  "romaji": "ii chōshi!",
+  "pt": "isso aí, continua assim!"
+ },
+ {
+  "id": "v-choushi-ni-noru",
+  "deck": "Vocabulário",
+  "front": "ちょうしにのる",
+  "kana": "ちょうしにのる",
+  "romaji": "chōshi ni noru",
+  "pt": "ficar se achando, empolgado demais"
+ },
+ {
+  "id": "v-choushi-ni-noru-na",
+  "deck": "Vocabulário",
+  "front": "ちょうしにのるな！",
+  "kana": "ちょうしにのるな",
+  "romaji": "chōshi ni noru na!",
+  "pt": "não se acha! (comum em anime)"
+ },
+ {
+  "id": "v-yokatta",
+  "deck": "Vocabulário",
+  "front": "よかった",
+  "kana": "よかった",
+  "romaji": "yokatta",
+  "pt": "que bom!"
+ },
+ {
+  "id": "v-choushi-ga-ii-desu-ka",
+  "deck": "Vocabulário",
+  "front": "ちょうしがいいですか？",
+  "kana": "ちょうしがいいですか",
+  "romaji": "chōshi ga ii desu ka?",
+  "pt": "você está bem?",
+  "example": "pergunta de sim ou não"
+ },
+ {
+  "id": "v-arigatou",
+  "deck": "Vocabulário",
+  "front": "ありがとう",
+  "kana": "ありがとう",
+  "romaji": "arigatō",
+  "pt": "obrigado(a) (casual)",
+  "example": "formal: ありがとうございます"
+ },
+ {
+  "id": "v-douitashimashite",
+  "deck": "Vocabulário",
+  "front": "どういたしまして",
+  "kana": "どういたしまして",
+  "romaji": "dō itashimashite",
+  "pt": "de nada (formal, de livro)"
+ },
+ {
+  "id": "v-ieie",
+  "deck": "Vocabulário",
+  "front": "いえいえ",
+  "kana": "いえいえ",
+  "romaji": "ieie",
+  "pt": "imagina, que nada (mais comum no dia a dia)"
+ },
+ {
+  "id": "v-iie",
+  "deck": "Vocabulário",
+  "front": "いいえ",
+  "kana": "いいえ",
+  "romaji": "iie",
+  "pt": "não; também \"de nada\""
+ },
+ {
+  "id": "v-arigatashi",
+  "deck": "Vocabulário",
+  "front": "ありがたし",
+  "kana": "ありがたし",
+  "romaji": "arigatashi",
+  "pt": "sou grato (forma antiga/clássica de ありがたい; samurai, anime de época)"
+ },
+ {
+  "id": "v-arigatai",
+  "deck": "Vocabulário",
+  "front": "ありがたい",
+  "kana": "ありがたい",
+  "romaji": "arigatai",
+  "pt": "grato, que bênção (forma moderna)"
+ },
+ {
+  "id": "v-domo-short",
+  "deck": "Vocabulário",
+  "front": "ども",
+  "kana": "ども",
+  "romaji": "domo",
+  "pt": "valeu, e aí (bem casual, de どうも)"
+ },
+ {
+  "id": "v-doumo",
+  "deck": "Vocabulário",
+  "front": "どうも",
+  "kana": "どうも",
+  "romaji": "dōmo",
+  "pt": "obrigado, olá, licença — palavra-coringa"
+ },
+ {
+  "id": "v-doumo-arigatou-gozaimasu",
+  "deck": "Vocabulário",
+  "front": "どうもありがとうございます",
+  "kana": "どうもありがとうございます",
+  "romaji": "dōmo arigatō gozaimasu",
+  "pt": "muito obrigado (formal)"
+ },
+ {
+  "id": "v-sou-desu-ne",
+  "deck": "Vocabulário",
+  "front": "そうですね",
+  "kana": "そうですね",
+  "romaji": "sō desu ne",
+  "pt": "é mesmo, pois é (concordar ou ganhar tempo)",
+  "example": "Tōryū escreveu そですね, faltou o う da vogal longa"
+ },
+ {
+  "id": "v-sou-da-ne",
+  "deck": "Vocabulário",
+  "front": "そうだね",
+  "kana": "そうだね",
+  "romaji": "sō da ne",
+  "pt": "é mesmo, pois é (casual)"
+ },
+ {
+  "id": "v-soda-ne",
+  "deck": "Vocabulário",
+  "front": "そだね",
+  "kana": "そだね",
+  "romaji": "soda ne",
+  "pt": "versão bem relaxada de そうだね (famosa pelo curling japonês em 2018)"
+ },
+ {
+  "id": "v-e",
+  "deck": "Vocabulário",
+  "front": "え",
+  "kana": "え",
+  "romaji": "e",
+  "pt": "desenho, pintura"
+ },
+ {
+  "id": "v-kyouryuu",
+  "deck": "Vocabulário",
+  "front": "きょうりゅう",
+  "kana": "きょうりゅう",
+  "romaji": "kyōryū",
+  "pt": "dinossauro"
+ },
+ {
+  "id": "v-onna-no-ko",
+  "deck": "Vocabulário",
+  "front": "おんなのこ",
+  "kana": "おんなのこ",
+  "romaji": "onna no ko",
+  "pt": "menina"
+ },
+ {
+  "id": "v-watashi",
+  "deck": "Vocabulário",
+  "front": "わたし",
+  "kana": "わたし",
+  "romaji": "watashi",
+  "pt": "eu"
+ },
+ {
+  "id": "v-haha",
+  "deck": "Vocabulário",
+  "front": "はは",
+  "kana": "はは",
+  "romaji": "haha",
+  "pt": "(minha) mãe"
+ },
+ {
+  "id": "v-kimochi",
+  "deck": "Vocabulário",
+  "front": "きもち",
+  "kana": "きもち",
+  "romaji": "kimochi",
+  "pt": "sentimento"
+ },
+ {
+  "id": "v-owari",
+  "deck": "Vocabulário",
+  "front": "おわり",
+  "kana": "おわり",
+  "romaji": "owari",
+  "pt": "fim"
+ },
+ {
+  "id": "v-nai",
+  "deck": "Vocabulário",
+  "front": "ない",
+  "kana": "ない",
+  "romaji": "nai",
+  "pt": "não ter, não existir"
+ },
+ {
+  "id": "v-kanojo",
+  "deck": "Vocabulário",
+  "front": "かのじょ",
+  "kana": "かのじょ",
+  "romaji": "kanojo",
+  "pt": "ela (também namorada)"
+ },
+ {
+  "id": "v-wakai",
+  "deck": "Vocabulário",
+  "front": "わかい",
+  "kana": "わかい",
+  "romaji": "wakai",
+  "pt": "jovem"
+ },
+ {
+  "id": "v-kono",
+  "deck": "Vocabulário",
+  "front": "この",
+  "kana": "この",
+  "romaji": "kono",
+  "pt": "este, esse (antes de substantivo)"
+ },
+ {
+  "id": "v-mimashita",
+  "deck": "Vocabulário",
+  "front": "みました",
+  "kana": "みました",
+  "romaji": "mimashita",
+  "pt": "vi"
+ },
+ {
+  "id": "v-kore",
+  "deck": "Vocabulário",
+  "front": "これ",
+  "kana": "これ",
+  "romaji": "kore",
+  "pt": "isto"
+ },
+ {
+  "id": "v-mite-kudasai",
+  "deck": "Vocabulário",
+  "front": "みてください",
+  "kana": "みてください",
+  "romaji": "mite kudasai",
+  "pt": "veja, por favor",
+  "example": "これみてください"
+ },
+ {
+  "id": "g-mitai",
+  "deck": "Gramática",
+  "front": "～みたい",
+  "kana": "みたい",
+  "romaji": "mitai",
+  "pt": "parece, é tipo, dá a impressão de (casual)",
+  "example": "Vale para o que se vê, ouve ou sente. Estrutura: substantivo / verbo na forma simples / adjetivo + みたい. Educado: みたいです"
+ },
+ {
+  "id": "g-kono-e-wa-kyouryuu-mitai-da",
+  "deck": "Gramática",
+  "front": "このえはきょうりゅうみたいだ",
+  "kana": "このえはきょうりゅうみたいだ",
+  "romaji": "kono e wa kyōryū mitai da",
+  "pt": "esse desenho parece um dinossauro"
+ },
+ {
+  "id": "g-kono-onna-no-ko-wa-watashi-no-haha-mitai-da",
+  "deck": "Gramática",
+  "front": "このおんなのこはわたしのははみたいだ",
+  "kana": "このおんなのこはわたしのははみたいだ",
+  "romaji": "kono onna no ko wa watashi no haha mitai da",
+  "pt": "essa menina parece com a minha mãe"
+ },
+ {
+  "id": "g-kono-kimochi-wa-owari-ga-nai-mitai-da",
+  "deck": "Gramática",
+  "front": "このきもちはおわりがないみたいだ",
+  "kana": "このきもちはおわりがないみたいだ",
+  "romaji": "kono kimochi wa owari ga nai mitai da",
+  "pt": "esse sentimento parece não ter fim"
+ },
+ {
+  "id": "g-kono-e-wa-kyouryuu-mitai-desu",
+  "deck": "Gramática",
+  "front": "このえはきょうりゅうみたいです",
+  "kana": "このえはきょうりゅうみたいです",
+  "romaji": "kono e wa kyōryū mitai desu",
+  "pt": "esse desenho parece um dinossauro (educado)"
+ },
+ {
+  "id": "g-ni-mieru",
+  "deck": "Gramática",
+  "front": "～にみえる",
+  "kana": "にみえる",
+  "romaji": "ni mieru",
+  "pt": "parece (pela aparência, pelo que se vê)",
+  "example": "Substantivo + にみえる; adjetivo-い: o い vira く + みえる"
+ },
+ {
+  "id": "g-kono-e-wa-kyouryuu-ni-mieru",
+  "deck": "Gramática",
+  "front": "このえはきょうりゅうにみえる",
+  "kana": "このえはきょうりゅうにみえる",
+  "romaji": "kono e wa kyōryū ni mieru",
+  "pt": "esse desenho parece ser um dinossauro (pela aparência)"
+ },
+ {
+  "id": "g-kanojo-wa-wakaku-mieru",
+  "deck": "Gramática",
+  "front": "かのじょはわかくみえる",
+  "kana": "かのじょはわかくみえる",
+  "romaji": "kanojo wa wakaku mieru",
+  "pt": "ela parece jovem",
+  "example": "わかい → わかく"
+ },
+ {
+  "id": "v-atarashii",
+  "deck": "Vocabulário",
+  "front": "あたらしい",
+  "kana": "あたらしい",
+  "romaji": "atarashii",
+  "pt": "novo",
+  "example": "adjetivo em い; o い não cai antes do substantivo"
+ },
+ {
+  "id": "v-kotoba",
+  "deck": "Vocabulário",
+  "front": "ことば",
+  "kana": "ことば",
+  "romaji": "kotoba",
+  "pt": "palavra(s)"
+ },
+ {
+  "id": "v-atarashii-kotoba",
+  "deck": "Vocabulário",
+  "front": "あたらしいことば",
+  "kana": "あたらしいことば",
+  "romaji": "atarashii kotoba",
+  "pt": "palavras novas"
+ },
+ {
+  "id": "v-benkyou-shimashita",
+  "deck": "Vocabulário",
+  "front": "べんきょうしました",
+  "kana": "べんきょうしました",
+  "romaji": "benkyō shimashita",
+  "pt": "estudei (passado educado de べんきょうします)"
+ },
+ {
+  "id": "g-mashita",
+  "deck": "Gramática",
+  "front": "～ました",
+  "kana": "ました",
+  "romaji": "~mashita",
+  "pt": "terminação do passado educado",
+  "example": "べんきょうします → べんきょうしました"
+ },
+ {
+  "id": "g-atarashii-kotoba-wo-benkyou-shimashita",
+  "deck": "Gramática",
+  "front": "あたらしいことばを べんきょうしました。",
+  "kana": "あたらしいことばをべんきょうしました",
+  "romaji": "atarashii kotoba wo benkyō shimashita",
+  "pt": "Estudei palavras novas. (frase do Tōryū)"
+ },
+ {
+  "id": "v-nihongo-no-benkyou-wa-dou-desu-ka",
+  "deck": "Vocabulário",
+  "front": "にほんごの べんきょうは どうですか？",
+  "kana": "にほんごのべんきょうはどうですか",
+  "romaji": "nihongo no benkyō wa dō desu ka?",
+  "pt": "Como está o estudo de japonês?"
+ },
+ {
+  "id": "g-nihongo-wo-benkyou-shimashita",
+  "deck": "Gramática",
+  "front": "にほんごを べんきょうしました。",
+  "kana": "にほんごをべんきょうしました",
+  "romaji": "nihongo wo benkyō shimashita",
+  "pt": "Estudei japonês. (frase do Tōryū, correta)"
+ },
+ {
+  "id": "v-kanpeki",
+  "deck": "Vocabulário",
+  "front": "かんぺき",
+  "kana": "かんぺき",
+  "romaji": "kanpeki",
+  "pt": "perfeito"
+ },
+ {
+  "id": "g-alexis-wa-eiga-sutaa-ni-miemasu",
+  "deck": "Gramática",
+  "front": "アレクシスは えいがスターに みえます。",
+  "kana": "あれくしすはえいがすたーにみえます",
+  "romaji": "Arekushisu wa eiga sutā ni miemasu",
+  "pt": "Alexis parece uma estrela de cinema. (frase do Tōryū, corrigida)",
+  "example": "Tōryū escreveu: あなたがえいがstarにみえる"
+ },
+ {
+  "id": "v-eiga",
+  "deck": "Vocabulário",
+  "front": "えいが",
+  "kana": "えいが",
+  "romaji": "eiga",
+  "pt": "filme, cinema"
+ },
+ {
+  "id": "v-sutaa",
+  "deck": "Vocabulário",
+  "front": "スター",
+  "kana": "すたー",
+  "romaji": "sutā",
+  "pt": "estrela (famosa)"
+ },
+ {
+  "id": "v-eiga-sutaa",
+  "deck": "Vocabulário",
+  "front": "えいがスター",
+  "kana": "えいがすたー",
+  "romaji": "eiga sutā",
+  "pt": "estrela de cinema"
+ },
+ {
+  "id": "v-anata",
+  "deck": "Vocabulário",
+  "front": "あなた",
+  "kana": "あなた",
+  "romaji": "anata",
+  "pt": "você",
+  "example": "soa distante; prefira o nome ou omitir"
+ },
+ {
+  "id": "v-eiga-sutaa-mitai",
+  "deck": "Vocabulário",
+  "front": "えいがスターみたい！",
+  "kana": "えいがすたーみたい",
+  "romaji": "eiga sutā mitai!",
+  "pt": "Parece uma estrela de cinema!"
+ },
+ {
+  "id": "v-daidaiiro",
+  "deck": "Vocabulário",
+  "front": "だいだいいろ (橙色)",
+  "kana": "だいだいいろ",
+  "romaji": "daidaiiro",
+  "pt": "laranja (cor)",
+  "example": "Tōryū escreveu だいだいろ; a forma completa é だいだいいろ"
+ },
+ {
+  "id": "v-ryuu",
+  "deck": "Vocabulário",
+  "front": "りゅう (竜/龍)",
+  "kana": "りゅう",
+  "romaji": "ryū",
+  "pt": "dragão"
+ },
+ {
+  "id": "v-isamu",
+  "deck": "Vocabulário",
+  "front": "いさむ (勇)",
+  "kana": "いさむ",
+  "romaji": "Isamu",
+  "pt": "Isamu, coragem/corajoso",
+  "example": "leitura on: ゆう"
+ },
+ {
+  "id": "v-touryuumon",
+  "deck": "Vocabulário",
+  "front": "とうりゅうもん (登竜門)",
+  "kana": "とうりゅうもん",
+  "romaji": "tōryūmon",
+  "pt": "portão do dragão; porta de entrada para o sucesso",
+  "example": "lenda da carpa que vira dragão"
+ },
+ {
+  "id": "v-yuudai",
+  "deck": "Vocabulário",
+  "front": "ゆうだい (雄大)",
+  "kana": "ゆうだい",
+  "romaji": "yūdai",
+  "pt": "grandioso, majestoso"
+ },
+ {
+  "id": "k-dai",
+  "deck": "Vocabulário",
+  "front": "大",
+  "kana": "おおきい / だい",
+  "romaji": "ookii / dai",
+  "pt": "grande",
+  "example": "kun: おおきい (vogal longa), on: だい"
+ },
+ {
+  "id": "k-yuu",
+  "deck": "Vocabulário",
+  "front": "勇",
+  "kana": "いさむ / ゆう",
+  "romaji": "isamu / yū",
+  "pt": "coragem",
+  "example": "kun: いさむ (nome), on: ゆう"
+ },
+ {
+  "id": "v-touryuu-yuudai",
+  "deck": "Vocabulário",
+  "front": "橙竜 勇大",
+  "kana": "とうりゅう ゆうだい",
+  "romaji": "Tōryū Yūdai",
+  "pt": "nome escolhido: \"dragão laranja de grande coragem\""
+ },
+ {
+  "id": "v-bijo",
+  "deck": "Vocabulário",
+  "front": "美女",
+  "kana": "びじょ",
+  "romaji": "bijo",
+  "pt": "mulher bonita, beldade"
+ },
+ {
+  "id": "v-sekkei-shiito",
+  "deck": "Vocabulário",
+  "front": "設計シート",
+  "kana": "せっけいしーと",
+  "romaji": "sekkei shīto",
+  "pt": "ficha de design/personagem"
+ },
+ {
+  "id": "v-sekkei",
+  "deck": "Vocabulário",
+  "front": "設計",
+  "kana": "せっけい",
+  "romaji": "sekkei",
+  "pt": "projeto, planta (design técnico)",
+  "example": "NÃO é \"personagem\""
+ },
+ {
+  "id": "v-kyarakutaa",
+  "deck": "Vocabulário",
+  "front": "キャラクター / キャラ",
+  "kana": "きゃらくたー / きゃら",
+  "romaji": "kyarakutā / kyara",
+  "pt": "personagem"
+ },
+ {
+  "id": "v-sns",
+  "deck": "Vocabulário",
+  "front": "SNS",
+  "kana": "えすえぬえす",
+  "romaji": "esu enu esu",
+  "pt": "redes sociais"
+ },
+ {
+  "id": "v-sakana",
+  "deck": "Vocabulário",
+  "front": "魚",
+  "kana": "さかな",
+  "romaji": "sakana",
+  "pt": "peixe",
+  "example": "Sakana AI"
+ },
+ {
+  "id": "v-namazu",
+  "deck": "Vocabulário",
+  "front": "なまず",
+  "kana": "なまず",
+  "romaji": "namazu",
+  "pt": "bagre",
+  "example": "Sakana Namazu"
+ },
+ {
+  "id": "v-fugu",
+  "deck": "Vocabulário",
+  "front": "ふぐ",
+  "kana": "ふぐ",
+  "romaji": "fugu",
+  "pt": "baiacu"
+ },
+ {
+  "id": "v-sawara",
+  "deck": "Vocabulário",
+  "front": "さわら",
+  "kana": "さわら",
+  "romaji": "sawara",
+  "pt": "cavala espanhola"
+ },
+ {
+  "id": "v-murasaki",
+  "deck": "Vocabulário",
+  "front": "紫",
+  "kana": "むらさき",
+  "romaji": "murasaki",
+  "pt": "roxo"
+ },
+ {
+  "id": "v-osakaben",
+  "deck": "Vocabulário",
+  "front": "大阪弁",
+  "kana": "おおさかべん",
+  "romaji": "ōsaka-ben",
+  "pt": "dialeto de Osaka"
+ },
+ {
+  "id": "v-yuudai-name",
+  "deck": "Vocabulário",
+  "front": "勇大",
+  "kana": "ゆうだい",
+  "romaji": "Yūdai",
+  "pt": "grande coragem; nome escolhido (勇 coragem + 大 grande)",
+  "example": "Não confundir com 雄大 (grandioso, majestoso)"
+ },
+ {
+  "id": "g-sama",
+  "deck": "Gramática",
+  "front": "～さま",
+  "kana": "さま",
+  "romaji": "~sama",
+  "pt": "honorífico muito respeitoso, usado para chefes, clientes e divindades",
+  "example": "橙竜さま"
+ },
+ {
+  "id": "g-san",
+  "deck": "Gramática",
+  "front": "～さん",
+  "kana": "さん",
+  "romaji": "~san",
+  "pt": "honorífico educado e neutro, pra quase qualquer pessoa"
+ },
+ {
+  "id": "g-kun",
+  "deck": "Gramática",
+  "front": "～くん",
+  "kana": "くん",
+  "romaji": "~kun",
+  "pt": "honorífico carinhoso/informal, geralmente para rapazes ou alguém mais novo",
+  "example": "勇大くん"
+ },
+ {
+  "id": "v-touryuu",
+  "deck": "Vocabulário",
+  "front": "橙竜",
+  "kana": "とうりゅう",
+  "romaji": "Tōryū",
+  "pt": "dragão laranja; nome escolhido (橙 laranja + 竜 dragão)"
+ },
+ {
+  "id": "v-kontesuto",
+  "deck": "Vocabulário",
+  "front": "コンテスト",
+  "kana": "こんてすと",
+  "romaji": "kontesuto",
+  "pt": "concurso"
+ },
+ {
+  "id": "v-orenji",
+  "deck": "Vocabulário",
+  "front": "オレンジ",
+  "kana": "おれんじ",
+  "romaji": "orenji",
+  "pt": "laranja",
+  "example": "Palavra emprestada; a cor em kanji também é だいだいいろ (橙色)"
+ },
+ {
+  "id": "v-shiro",
+  "deck": "Vocabulário",
+  "front": "白",
+  "kana": "しろ",
+  "romaji": "shiro",
+  "pt": "branco"
+ },
+ {
+  "id": "v-me-olho",
+  "deck": "Vocabulário",
+  "front": "目",
+  "kana": "め",
+  "romaji": "me",
+  "pt": "olho",
+  "example": "Kanji de olho; ex.: くろい 目 (olhos pretos)"
+ },
+ {
+  "id": "v-omedetou",
+  "deck": "Vocabulário",
+  "front": "おめでとう",
+  "kana": "おめでとう",
+  "romaji": "omedetō",
+  "pt": "Parabéns! (por uma conquista: aniversário, aprovação, Ano Novo)",
+  "example": "お誕生日おめでとう！ (Otanjōbi omedetō! — Feliz aniversário!). Palavra que o Tōryū escreveu."
+ },
+ {
+  "id": "v-yoku-yatta",
+  "deck": "Vocabulário",
+  "front": "よくやった",
+  "kana": "よくやった",
+  "romaji": "yoku yatta",
+  "pt": "Mandou bem! / Bom trabalho! (casual, elogio a algo bem feito)",
+  "example": "よくやった！ (Yoku yatta! — Mandou bem!)"
+ },
+ {
+  "id": "v-otsukaresama",
+  "deck": "Vocabulário",
+  "front": "お疲れ様",
+  "kana": "おつかれさま",
+  "romaji": "otsukaresama",
+  "pt": "Obrigado pelo esforço / Bom trabalho (depois do trabalho ou de uma tarefa)",
+  "example": "お疲れ様でした！ (Otsukaresama deshita!)"
+ },
+ {
+  "id": "v-ii-yo",
+  "deck": "Vocabulário",
+  "front": "いいよ",
+  "kana": "いいよ",
+  "romaji": "ii yo",
+  "pt": "imagina / de boa / tudo bem (resposta casual a um obrigado)",
+  "example": "ありがとう！ — いいよ！"
+ }
+]

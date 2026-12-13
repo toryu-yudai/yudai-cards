@@ -1,0 +1,2023 @@
+{
+ "fonte": "JLPT Sensei — JLPT N5 Kanji List (https://jlptsensei.com/jlpt-n5-kanji-list/); leituras conferidas com o KANJIDIC (via kanjiapi.dev)",
+ "kanji": [
+  {
+   "id": "kj-1",
+   "kanji": "日",
+   "on": [
+    {
+     "kana": "ニチ",
+     "romaji": "nichi"
+    },
+    {
+     "kana": "ジツ",
+     "romaji": "jitsu"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "ひ",
+     "romaji": "hi"
+    },
+    {
+     "kana": "か",
+     "romaji": "ka"
+    }
+   ],
+   "pt": "dia, sol",
+   "exemplo": {
+    "palavra": "日本",
+    "leitura": "にほん",
+    "romaji": "nihon",
+    "pt": "Japão"
+   }
+  },
+  {
+   "id": "kj-2",
+   "kanji": "一",
+   "on": [
+    {
+     "kana": "イチ",
+     "romaji": "ichi"
+    },
+    {
+     "kana": "イツ",
+     "romaji": "itsu"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "ひと(つ)",
+     "romaji": "hito(tsu)"
+    }
+   ],
+   "pt": "um",
+   "exemplo": {
+    "palavra": "一つ",
+    "leitura": "ひとつ",
+    "romaji": "hitotsu",
+    "pt": "um (objeto)"
+   }
+  },
+  {
+   "id": "kj-3",
+   "kanji": "国",
+   "on": [
+    {
+     "kana": "コク",
+     "romaji": "koku"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "くに",
+     "romaji": "kuni"
+    }
+   ],
+   "pt": "país",
+   "exemplo": {
+    "palavra": "国",
+    "leitura": "くに",
+    "romaji": "kuni",
+    "pt": "país"
+   }
+  },
+  {
+   "id": "kj-4",
+   "kanji": "人",
+   "on": [
+    {
+     "kana": "ジン",
+     "romaji": "jin"
+    },
+    {
+     "kana": "ニン",
+     "romaji": "nin"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "ひと",
+     "romaji": "hito"
+    }
+   ],
+   "pt": "pessoa",
+   "exemplo": {
+    "palavra": "日本人",
+    "leitura": "にほんじん",
+    "romaji": "nihonjin",
+    "pt": "japonês (pessoa)"
+   }
+  },
+  {
+   "id": "kj-5",
+   "kanji": "年",
+   "on": [
+    {
+     "kana": "ネン",
+     "romaji": "nen"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "とし",
+     "romaji": "toshi"
+    }
+   ],
+   "pt": "ano",
+   "exemplo": {
+    "palavra": "今年",
+    "leitura": "ことし",
+    "romaji": "kotoshi",
+    "pt": "este ano"
+   }
+  },
+  {
+   "id": "kj-6",
+   "kanji": "大",
+   "on": [
+    {
+     "kana": "ダイ",
+     "romaji": "dai"
+    },
+    {
+     "kana": "タイ",
+     "romaji": "tai"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "おお(きい)",
+     "romaji": "oo(kii)"
+    }
+   ],
+   "pt": "grande",
+   "exemplo": {
+    "palavra": "大きい",
+    "leitura": "おおきい",
+    "romaji": "ōkii",
+    "pt": "grande"
+   }
+  },
+  {
+   "id": "kj-7",
+   "kanji": "十",
+   "on": [
+    {
+     "kana": "ジュウ",
+     "romaji": "juu"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "とお",
+     "romaji": "too"
+    }
+   ],
+   "pt": "dez",
+   "exemplo": {
+    "palavra": "十月",
+    "leitura": "じゅうがつ",
+    "romaji": "jūgatsu",
+    "pt": "outubro"
+   }
+  },
+  {
+   "id": "kj-8",
+   "kanji": "二",
+   "on": [
+    {
+     "kana": "ニ",
+     "romaji": "ni"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "ふた(つ)",
+     "romaji": "futa(tsu)"
+    }
+   ],
+   "pt": "dois",
+   "exemplo": {
+    "palavra": "二人",
+    "leitura": "ふたり",
+    "romaji": "futari",
+    "pt": "duas pessoas"
+   }
+  },
+  {
+   "id": "kj-9",
+   "kanji": "本",
+   "on": [
+    {
+     "kana": "ホン",
+     "romaji": "hon"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "もと",
+     "romaji": "moto"
+    }
+   ],
+   "pt": "livro; origem",
+   "exemplo": {
+    "palavra": "本",
+    "leitura": "ほん",
+    "romaji": "hon",
+    "pt": "livro"
+   }
+  },
+  {
+   "id": "kj-10",
+   "kanji": "中",
+   "on": [
+    {
+     "kana": "チュウ",
+     "romaji": "chuu"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "なか",
+     "romaji": "naka"
+    }
+   ],
+   "pt": "meio, dentro",
+   "exemplo": {
+    "palavra": "中国",
+    "leitura": "ちゅうごく",
+    "romaji": "chūgoku",
+    "pt": "China"
+   }
+  },
+  {
+   "id": "kj-11",
+   "kanji": "長",
+   "on": [
+    {
+     "kana": "チョウ",
+     "romaji": "chou"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "なが(い)",
+     "romaji": "naga(i)"
+    }
+   ],
+   "pt": "longo; chefe",
+   "exemplo": {
+    "palavra": "長い",
+    "leitura": "ながい",
+    "romaji": "nagai",
+    "pt": "comprido, longo"
+   }
+  },
+  {
+   "id": "kj-12",
+   "kanji": "出",
+   "on": [
+    {
+     "kana": "シュツ",
+     "romaji": "shutsu"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "で(る)",
+     "romaji": "de(ru)"
+    },
+    {
+     "kana": "だ(す)",
+     "romaji": "da(su)"
+    }
+   ],
+   "pt": "sair; tirar",
+   "exemplo": {
+    "palavra": "出口",
+    "leitura": "でぐち",
+    "romaji": "deguchi",
+    "pt": "saída"
+   }
+  },
+  {
+   "id": "kj-13",
+   "kanji": "三",
+   "on": [
+    {
+     "kana": "サン",
+     "romaji": "san"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "みっ(つ)",
+     "romaji": "mi(ttsu)"
+    }
+   ],
+   "pt": "três",
+   "exemplo": {
+    "palavra": "三月",
+    "leitura": "さんがつ",
+    "romaji": "sangatsu",
+    "pt": "março"
+   }
+  },
+  {
+   "id": "kj-14",
+   "kanji": "時",
+   "on": [
+    {
+     "kana": "ジ",
+     "romaji": "ji"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "とき",
+     "romaji": "toki"
+    }
+   ],
+   "pt": "tempo, hora",
+   "exemplo": {
+    "palavra": "時間",
+    "leitura": "じかん",
+    "romaji": "jikan",
+    "pt": "tempo, horas"
+   }
+  },
+  {
+   "id": "kj-15",
+   "kanji": "行",
+   "on": [
+    {
+     "kana": "コウ",
+     "romaji": "kou"
+    },
+    {
+     "kana": "ギョウ",
+     "romaji": "gyou"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "い(く)",
+     "romaji": "i(ku)"
+    },
+    {
+     "kana": "おこな(う)",
+     "romaji": "okona(u)"
+    }
+   ],
+   "pt": "ir; realizar",
+   "exemplo": {
+    "palavra": "行きます",
+    "leitura": "いきます",
+    "romaji": "ikimasu",
+    "pt": "vou"
+   }
+  },
+  {
+   "id": "kj-16",
+   "kanji": "見",
+   "on": [
+    {
+     "kana": "ケン",
+     "romaji": "ken"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "み(る)",
+     "romaji": "mi(ru)"
+    },
+    {
+     "kana": "み(せる)",
+     "romaji": "mi(seru)"
+    }
+   ],
+   "pt": "ver",
+   "exemplo": {
+    "palavra": "見ます",
+    "leitura": "みます",
+    "romaji": "mimasu",
+    "pt": "vejo, assisto"
+   }
+  },
+  {
+   "id": "kj-17",
+   "kanji": "月",
+   "on": [
+    {
+     "kana": "ゲツ",
+     "romaji": "getsu"
+    },
+    {
+     "kana": "ガツ",
+     "romaji": "gatsu"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "つき",
+     "romaji": "tsuki"
+    }
+   ],
+   "pt": "lua, mês",
+   "exemplo": {
+    "palavra": "月曜日",
+    "leitura": "げつようび",
+    "romaji": "getsuyōbi",
+    "pt": "segunda-feira"
+   }
+  },
+  {
+   "id": "kj-18",
+   "kanji": "分",
+   "on": [
+    {
+     "kana": "ブン",
+     "romaji": "bun"
+    },
+    {
+     "kana": "フン",
+     "romaji": "fun"
+    },
+    {
+     "kana": "ブ",
+     "romaji": "bu"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "わ(かる)",
+     "romaji": "wa(karu)"
+    },
+    {
+     "kana": "わ(ける)",
+     "romaji": "wa(keru)"
+    }
+   ],
+   "pt": "parte, minuto; entender",
+   "exemplo": {
+    "palavra": "分かります",
+    "leitura": "わかります",
+    "romaji": "wakarimasu",
+    "pt": "entendo"
+   }
+  },
+  {
+   "id": "kj-19",
+   "kanji": "後",
+   "on": [
+    {
+     "kana": "ゴ",
+     "romaji": "go"
+    },
+    {
+     "kana": "コウ",
+     "romaji": "kou"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "うし(ろ)",
+     "romaji": "ushi(ro)"
+    },
+    {
+     "kana": "あと",
+     "romaji": "ato"
+    }
+   ],
+   "pt": "depois, atrás",
+   "exemplo": {
+    "palavra": "午後",
+    "leitura": "ごご",
+    "romaji": "gogo",
+    "pt": "tarde (depois do meio-dia)"
+   }
+  },
+  {
+   "id": "kj-20",
+   "kanji": "前",
+   "on": [
+    {
+     "kana": "ゼン",
+     "romaji": "zen"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "まえ",
+     "romaji": "mae"
+    }
+   ],
+   "pt": "frente, antes",
+   "exemplo": {
+    "palavra": "前",
+    "leitura": "まえ",
+    "romaji": "mae",
+    "pt": "frente, antes"
+   }
+  },
+  {
+   "id": "kj-21",
+   "kanji": "生",
+   "on": [
+    {
+     "kana": "セイ",
+     "romaji": "sei"
+    },
+    {
+     "kana": "ショウ",
+     "romaji": "shou"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "い(きる)",
+     "romaji": "i(kiru)"
+    },
+    {
+     "kana": "う(まれる)",
+     "romaji": "u(mareru)"
+    },
+    {
+     "kana": "なま",
+     "romaji": "nama"
+    }
+   ],
+   "pt": "vida, nascer; cru",
+   "exemplo": {
+    "palavra": "先生",
+    "leitura": "せんせい",
+    "romaji": "sensei",
+    "pt": "professor"
+   }
+  },
+  {
+   "id": "kj-22",
+   "kanji": "五",
+   "on": [
+    {
+     "kana": "ゴ",
+     "romaji": "go"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "いつ(つ)",
+     "romaji": "itsu(tsu)"
+    }
+   ],
+   "pt": "cinco",
+   "exemplo": {
+    "palavra": "五月",
+    "leitura": "ごがつ",
+    "romaji": "gogatsu",
+    "pt": "maio"
+   }
+  },
+  {
+   "id": "kj-23",
+   "kanji": "間",
+   "on": [
+    {
+     "kana": "カン",
+     "romaji": "kan"
+    },
+    {
+     "kana": "ケン",
+     "romaji": "ken"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "あいだ",
+     "romaji": "aida"
+    },
+    {
+     "kana": "ま",
+     "romaji": "ma"
+    }
+   ],
+   "pt": "intervalo, entre",
+   "exemplo": {
+    "palavra": "人間",
+    "leitura": "にんげん",
+    "romaji": "ningen",
+    "pt": "ser humano"
+   }
+  },
+  {
+   "id": "kj-24",
+   "kanji": "上",
+   "on": [
+    {
+     "kana": "ジョウ",
+     "romaji": "jou"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "うえ",
+     "romaji": "ue"
+    },
+    {
+     "kana": "あ(げる)",
+     "romaji": "a(geru)"
+    },
+    {
+     "kana": "のぼ(る)",
+     "romaji": "nobo(ru)"
+    }
+   ],
+   "pt": "em cima, subir",
+   "exemplo": {
+    "palavra": "上手",
+    "leitura": "じょうず",
+    "romaji": "jōzu",
+    "pt": "habilidoso"
+   }
+  },
+  {
+   "id": "kj-25",
+   "kanji": "東",
+   "on": [
+    {
+     "kana": "トウ",
+     "romaji": "tou"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "ひがし",
+     "romaji": "higashi"
+    }
+   ],
+   "pt": "leste",
+   "exemplo": {
+    "palavra": "東京",
+    "leitura": "とうきょう",
+    "romaji": "tōkyō",
+    "pt": "Tóquio"
+   }
+  },
+  {
+   "id": "kj-26",
+   "kanji": "四",
+   "on": [
+    {
+     "kana": "シ",
+     "romaji": "shi"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "よっ(つ)",
+     "romaji": "yo(ttsu)"
+    },
+    {
+     "kana": "よん",
+     "romaji": "yon"
+    }
+   ],
+   "pt": "quatro",
+   "exemplo": {
+    "palavra": "四月",
+    "leitura": "しがつ",
+    "romaji": "shigatsu",
+    "pt": "abril"
+   }
+  },
+  {
+   "id": "kj-27",
+   "kanji": "今",
+   "on": [
+    {
+     "kana": "コン",
+     "romaji": "kon"
+    },
+    {
+     "kana": "キン",
+     "romaji": "kin"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "いま",
+     "romaji": "ima"
+    }
+   ],
+   "pt": "agora",
+   "exemplo": {
+    "palavra": "今日",
+    "leitura": "きょう",
+    "romaji": "kyō",
+    "pt": "hoje"
+   }
+  },
+  {
+   "id": "kj-28",
+   "kanji": "金",
+   "on": [
+    {
+     "kana": "キン",
+     "romaji": "kin"
+    },
+    {
+     "kana": "コン",
+     "romaji": "kon"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "かね",
+     "romaji": "kane"
+    }
+   ],
+   "pt": "ouro, dinheiro",
+   "exemplo": {
+    "palavra": "お金",
+    "leitura": "おかね",
+    "romaji": "okane",
+    "pt": "dinheiro"
+   }
+  },
+  {
+   "id": "kj-29",
+   "kanji": "九",
+   "on": [
+    {
+     "kana": "キュウ",
+     "romaji": "kyuu"
+    },
+    {
+     "kana": "ク",
+     "romaji": "ku"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "ここの(つ)",
+     "romaji": "kokono(tsu)"
+    }
+   ],
+   "pt": "nove",
+   "exemplo": {
+    "palavra": "九月",
+    "leitura": "くがつ",
+    "romaji": "kugatsu",
+    "pt": "setembro"
+   }
+  },
+  {
+   "id": "kj-30",
+   "kanji": "入",
+   "on": [
+    {
+     "kana": "ニュウ",
+     "romaji": "nyuu"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "い(る)",
+     "romaji": "i(ru)"
+    },
+    {
+     "kana": "はい(る)",
+     "romaji": "hai(ru)"
+    }
+   ],
+   "pt": "entrar",
+   "exemplo": {
+    "palavra": "入口",
+    "leitura": "いりぐち",
+    "romaji": "iriguchi",
+    "pt": "entrada"
+   }
+  },
+  {
+   "id": "kj-31",
+   "kanji": "学",
+   "on": [
+    {
+     "kana": "ガク",
+     "romaji": "gaku"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "まな(ぶ)",
+     "romaji": "mana(bu)"
+    }
+   ],
+   "pt": "estudo",
+   "exemplo": {
+    "palavra": "学生",
+    "leitura": "がくせい",
+    "romaji": "gakusei",
+    "pt": "estudante"
+   }
+  },
+  {
+   "id": "kj-32",
+   "kanji": "高",
+   "on": [
+    {
+     "kana": "コウ",
+     "romaji": "kou"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "たか(い)",
+     "romaji": "taka(i)"
+    }
+   ],
+   "pt": "alto, caro",
+   "exemplo": {
+    "palavra": "高い",
+    "leitura": "たかい",
+    "romaji": "takai",
+    "pt": "alto, caro"
+   }
+  },
+  {
+   "id": "kj-33",
+   "kanji": "円",
+   "on": [
+    {
+     "kana": "エン",
+     "romaji": "en"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "まる(い)",
+     "romaji": "maru(i)"
+    }
+   ],
+   "pt": "círculo, iene",
+   "exemplo": {
+    "palavra": "百円",
+    "leitura": "ひゃくえん",
+    "romaji": "hyaku en",
+    "pt": "100 ienes"
+   }
+  },
+  {
+   "id": "kj-34",
+   "kanji": "子",
+   "on": [
+    {
+     "kana": "シ",
+     "romaji": "shi"
+    },
+    {
+     "kana": "ス",
+     "romaji": "su"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "こ",
+     "romaji": "ko"
+    }
+   ],
+   "pt": "criança",
+   "exemplo": {
+    "palavra": "女の子",
+    "leitura": "おんなのこ",
+    "romaji": "onna no ko",
+    "pt": "menina"
+   }
+  },
+  {
+   "id": "kj-35",
+   "kanji": "外",
+   "on": [
+    {
+     "kana": "ガイ",
+     "romaji": "gai"
+    },
+    {
+     "kana": "ゲ",
+     "romaji": "ge"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "そと",
+     "romaji": "soto"
+    },
+    {
+     "kana": "ほか",
+     "romaji": "hoka"
+    }
+   ],
+   "pt": "fora",
+   "exemplo": {
+    "palavra": "外国",
+    "leitura": "がいこく",
+    "romaji": "gaikoku",
+    "pt": "país estrangeiro"
+   }
+  },
+  {
+   "id": "kj-36",
+   "kanji": "八",
+   "on": [
+    {
+     "kana": "ハチ",
+     "romaji": "hachi"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "やっ(つ)",
+     "romaji": "ya(ttsu)"
+    }
+   ],
+   "pt": "oito",
+   "exemplo": {
+    "palavra": "八月",
+    "leitura": "はちがつ",
+    "romaji": "hachigatsu",
+    "pt": "agosto"
+   }
+  },
+  {
+   "id": "kj-37",
+   "kanji": "六",
+   "on": [
+    {
+     "kana": "ロク",
+     "romaji": "roku"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "むっ(つ)",
+     "romaji": "mu(ttsu)"
+    }
+   ],
+   "pt": "seis",
+   "exemplo": {
+    "palavra": "六月",
+    "leitura": "ろくがつ",
+    "romaji": "rokugatsu",
+    "pt": "junho"
+   }
+  },
+  {
+   "id": "kj-38",
+   "kanji": "下",
+   "on": [
+    {
+     "kana": "カ",
+     "romaji": "ka"
+    },
+    {
+     "kana": "ゲ",
+     "romaji": "ge"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "した",
+     "romaji": "shita"
+    },
+    {
+     "kana": "さ(げる)",
+     "romaji": "sa(geru)"
+    },
+    {
+     "kana": "くだ(さる)",
+     "romaji": "kuda(saru)"
+    }
+   ],
+   "pt": "embaixo, descer",
+   "exemplo": {
+    "palavra": "下",
+    "leitura": "した",
+    "romaji": "shita",
+    "pt": "embaixo"
+   }
+  },
+  {
+   "id": "kj-39",
+   "kanji": "来",
+   "on": [
+    {
+     "kana": "ライ",
+     "romaji": "rai"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "く(る)",
+     "romaji": "ku(ru)"
+    }
+   ],
+   "pt": "vir",
+   "exemplo": {
+    "palavra": "来年",
+    "leitura": "らいねん",
+    "romaji": "rainen",
+    "pt": "ano que vem"
+   }
+  },
+  {
+   "id": "kj-40",
+   "kanji": "気",
+   "on": [
+    {
+     "kana": "キ",
+     "romaji": "ki"
+    },
+    {
+     "kana": "ケ",
+     "romaji": "ke"
+    }
+   ],
+   "kun": [],
+   "pt": "espírito, ânimo",
+   "exemplo": {
+    "palavra": "元気",
+    "leitura": "げんき",
+    "romaji": "genki",
+    "pt": "disposto, bem"
+   }
+  },
+  {
+   "id": "kj-41",
+   "kanji": "小",
+   "on": [
+    {
+     "kana": "ショウ",
+     "romaji": "shou"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "ちい(さい)",
+     "romaji": "chii(sai)"
+    },
+    {
+     "kana": "こ",
+     "romaji": "ko"
+    }
+   ],
+   "pt": "pequeno",
+   "exemplo": {
+    "palavra": "小さい",
+    "leitura": "ちいさい",
+    "romaji": "chiisai",
+    "pt": "pequeno"
+   }
+  },
+  {
+   "id": "kj-42",
+   "kanji": "七",
+   "on": [
+    {
+     "kana": "シチ",
+     "romaji": "shichi"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "なな",
+     "romaji": "nana"
+    },
+    {
+     "kana": "なな(つ)",
+     "romaji": "nana(tsu)"
+    }
+   ],
+   "pt": "sete",
+   "exemplo": {
+    "palavra": "七月",
+    "leitura": "しちがつ",
+    "romaji": "shichigatsu",
+    "pt": "julho"
+   }
+  },
+  {
+   "id": "kj-43",
+   "kanji": "山",
+   "on": [
+    {
+     "kana": "サン",
+     "romaji": "san"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "やま",
+     "romaji": "yama"
+    }
+   ],
+   "pt": "montanha",
+   "exemplo": {
+    "palavra": "山",
+    "leitura": "やま",
+    "romaji": "yama",
+    "pt": "montanha"
+   }
+  },
+  {
+   "id": "kj-44",
+   "kanji": "話",
+   "on": [
+    {
+     "kana": "ワ",
+     "romaji": "wa"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "はな(す)",
+     "romaji": "hana(su)"
+    },
+    {
+     "kana": "はなし",
+     "romaji": "hanashi"
+    }
+   ],
+   "pt": "falar, conversa",
+   "exemplo": {
+    "palavra": "電話",
+    "leitura": "でんわ",
+    "romaji": "denwa",
+    "pt": "telefone"
+   }
+  },
+  {
+   "id": "kj-45",
+   "kanji": "女",
+   "on": [
+    {
+     "kana": "ジョ",
+     "romaji": "jo"
+    },
+    {
+     "kana": "ニョ",
+     "romaji": "nyo"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "おんな",
+     "romaji": "onna"
+    },
+    {
+     "kana": "め",
+     "romaji": "me"
+    }
+   ],
+   "pt": "mulher",
+   "exemplo": {
+    "palavra": "女の人",
+    "leitura": "おんなのひと",
+    "romaji": "onna no hito",
+    "pt": "mulher"
+   }
+  },
+  {
+   "id": "kj-46",
+   "kanji": "北",
+   "on": [
+    {
+     "kana": "ホク",
+     "romaji": "hoku"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "きた",
+     "romaji": "kita"
+    }
+   ],
+   "pt": "norte",
+   "exemplo": {
+    "palavra": "北",
+    "leitura": "きた",
+    "romaji": "kita",
+    "pt": "norte"
+   }
+  },
+  {
+   "id": "kj-47",
+   "kanji": "午",
+   "on": [
+    {
+     "kana": "ゴ",
+     "romaji": "go"
+    }
+   ],
+   "kun": [],
+   "pt": "meio-dia",
+   "exemplo": {
+    "palavra": "午前",
+    "leitura": "ごぜん",
+    "romaji": "gozen",
+    "pt": "manhã (antes do meio-dia)"
+   }
+  },
+  {
+   "id": "kj-48",
+   "kanji": "百",
+   "on": [
+    {
+     "kana": "ヒャク",
+     "romaji": "hyaku"
+    }
+   ],
+   "kun": [],
+   "pt": "cem",
+   "exemplo": {
+    "palavra": "三百",
+    "leitura": "さんびゃく",
+    "romaji": "sanbyaku",
+    "pt": "trezentos"
+   }
+  },
+  {
+   "id": "kj-49",
+   "kanji": "書",
+   "on": [
+    {
+     "kana": "ショ",
+     "romaji": "sho"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "か(く)",
+     "romaji": "ka(ku)"
+    }
+   ],
+   "pt": "escrever",
+   "exemplo": {
+    "palavra": "書きます",
+    "leitura": "かきます",
+    "romaji": "kakimasu",
+    "pt": "escrevo"
+   }
+  },
+  {
+   "id": "kj-50",
+   "kanji": "先",
+   "on": [
+    {
+     "kana": "セン",
+     "romaji": "sen"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "さき",
+     "romaji": "saki"
+    }
+   ],
+   "pt": "antes, à frente",
+   "exemplo": {
+    "palavra": "先月",
+    "leitura": "せんげつ",
+    "romaji": "sengetsu",
+    "pt": "mês passado"
+   }
+  },
+  {
+   "id": "kj-51",
+   "kanji": "名",
+   "on": [
+    {
+     "kana": "メイ",
+     "romaji": "mei"
+    },
+    {
+     "kana": "ミョウ",
+     "romaji": "myou"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "な",
+     "romaji": "na"
+    }
+   ],
+   "pt": "nome",
+   "exemplo": {
+    "palavra": "名前",
+    "leitura": "なまえ",
+    "romaji": "namae",
+    "pt": "nome"
+   }
+  },
+  {
+   "id": "kj-52",
+   "kanji": "川",
+   "on": [
+    {
+     "kana": "セン",
+     "romaji": "sen"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "かわ",
+     "romaji": "kawa"
+    }
+   ],
+   "pt": "rio",
+   "exemplo": {
+    "palavra": "川",
+    "leitura": "かわ",
+    "romaji": "kawa",
+    "pt": "rio"
+   }
+  },
+  {
+   "id": "kj-53",
+   "kanji": "千",
+   "on": [
+    {
+     "kana": "セン",
+     "romaji": "sen"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "ち",
+     "romaji": "chi"
+    }
+   ],
+   "pt": "mil",
+   "exemplo": {
+    "palavra": "千円",
+    "leitura": "せんえん",
+    "romaji": "sen en",
+    "pt": "mil ienes"
+   }
+  },
+  {
+   "id": "kj-54",
+   "kanji": "水",
+   "on": [
+    {
+     "kana": "スイ",
+     "romaji": "sui"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "みず",
+     "romaji": "mizu"
+    }
+   ],
+   "pt": "água",
+   "exemplo": {
+    "palavra": "水曜日",
+    "leitura": "すいようび",
+    "romaji": "suiyōbi",
+    "pt": "quarta-feira"
+   }
+  },
+  {
+   "id": "kj-55",
+   "kanji": "半",
+   "on": [
+    {
+     "kana": "ハン",
+     "romaji": "han"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "なか(ば)",
+     "romaji": "naka(ba)"
+    }
+   ],
+   "pt": "metade",
+   "exemplo": {
+    "palavra": "半分",
+    "leitura": "はんぶん",
+    "romaji": "hanbun",
+    "pt": "metade"
+   }
+  },
+  {
+   "id": "kj-56",
+   "kanji": "男",
+   "on": [
+    {
+     "kana": "ダン",
+     "romaji": "dan"
+    },
+    {
+     "kana": "ナン",
+     "romaji": "nan"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "おとこ",
+     "romaji": "otoko"
+    }
+   ],
+   "pt": "homem",
+   "exemplo": {
+    "palavra": "男の子",
+    "leitura": "おとこのこ",
+    "romaji": "otoko no ko",
+    "pt": "menino"
+   }
+  },
+  {
+   "id": "kj-57",
+   "kanji": "西",
+   "on": [
+    {
+     "kana": "セイ",
+     "romaji": "sei"
+    },
+    {
+     "kana": "サイ",
+     "romaji": "sai"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "にし",
+     "romaji": "nishi"
+    }
+   ],
+   "pt": "oeste",
+   "exemplo": {
+    "palavra": "西口",
+    "leitura": "にしぐち",
+    "romaji": "nishiguchi",
+    "pt": "saída oeste"
+   }
+  },
+  {
+   "id": "kj-58",
+   "kanji": "電",
+   "on": [
+    {
+     "kana": "デン",
+     "romaji": "den"
+    }
+   ],
+   "kun": [],
+   "pt": "eletricidade",
+   "exemplo": {
+    "palavra": "電車",
+    "leitura": "でんしゃ",
+    "romaji": "densha",
+    "pt": "trem"
+   }
+  },
+  {
+   "id": "kj-59",
+   "kanji": "校",
+   "on": [
+    {
+     "kana": "コウ",
+     "romaji": "kou"
+    }
+   ],
+   "kun": [],
+   "pt": "escola",
+   "exemplo": {
+    "palavra": "学校",
+    "leitura": "がっこう",
+    "romaji": "gakkō",
+    "pt": "escola"
+   }
+  },
+  {
+   "id": "kj-60",
+   "kanji": "語",
+   "on": [
+    {
+     "kana": "ゴ",
+     "romaji": "go"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "かた(る)",
+     "romaji": "kata(ru)"
+    }
+   ],
+   "pt": "língua, palavra",
+   "exemplo": {
+    "palavra": "日本語",
+    "leitura": "にほんご",
+    "romaji": "nihongo",
+    "pt": "língua japonesa"
+   }
+  },
+  {
+   "id": "kj-61",
+   "kanji": "土",
+   "on": [
+    {
+     "kana": "ド",
+     "romaji": "do"
+    },
+    {
+     "kana": "ト",
+     "romaji": "to"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "つち",
+     "romaji": "tsuchi"
+    }
+   ],
+   "pt": "terra, solo",
+   "exemplo": {
+    "palavra": "土曜日",
+    "leitura": "どようび",
+    "romaji": "doyōbi",
+    "pt": "sábado"
+   }
+  },
+  {
+   "id": "kj-62",
+   "kanji": "木",
+   "on": [
+    {
+     "kana": "モク",
+     "romaji": "moku"
+    },
+    {
+     "kana": "ボク",
+     "romaji": "boku"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "き",
+     "romaji": "ki"
+    }
+   ],
+   "pt": "árvore, madeira",
+   "exemplo": {
+    "palavra": "木曜日",
+    "leitura": "もくようび",
+    "romaji": "mokuyōbi",
+    "pt": "quinta-feira"
+   }
+  },
+  {
+   "id": "kj-63",
+   "kanji": "聞",
+   "on": [
+    {
+     "kana": "ブン",
+     "romaji": "bun"
+    },
+    {
+     "kana": "モン",
+     "romaji": "mon"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "き(く)",
+     "romaji": "ki(ku)"
+    }
+   ],
+   "pt": "ouvir; perguntar",
+   "exemplo": {
+    "palavra": "聞きます",
+    "leitura": "ききます",
+    "romaji": "kikimasu",
+    "pt": "ouço"
+   }
+  },
+  {
+   "id": "kj-64",
+   "kanji": "食",
+   "on": [
+    {
+     "kana": "ショク",
+     "romaji": "shoku"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "た(べる)",
+     "romaji": "ta(beru)"
+    },
+    {
+     "kana": "く(う)",
+     "romaji": "ku(u)"
+    }
+   ],
+   "pt": "comer",
+   "exemplo": {
+    "palavra": "食べます",
+    "leitura": "たべます",
+    "romaji": "tabemasu",
+    "pt": "como (comer)"
+   }
+  },
+  {
+   "id": "kj-65",
+   "kanji": "車",
+   "on": [
+    {
+     "kana": "シャ",
+     "romaji": "sha"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "くるま",
+     "romaji": "kuruma"
+    }
+   ],
+   "pt": "carro",
+   "exemplo": {
+    "palavra": "車",
+    "leitura": "くるま",
+    "romaji": "kuruma",
+    "pt": "carro"
+   }
+  },
+  {
+   "id": "kj-66",
+   "kanji": "何",
+   "on": [
+    {
+     "kana": "カ",
+     "romaji": "ka"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "なに",
+     "romaji": "nani"
+    },
+    {
+     "kana": "なん",
+     "romaji": "nan"
+    }
+   ],
+   "pt": "o quê",
+   "exemplo": {
+    "palavra": "何時",
+    "leitura": "なんじ",
+    "romaji": "nanji",
+    "pt": "que horas"
+   }
+  },
+  {
+   "id": "kj-67",
+   "kanji": "南",
+   "on": [
+    {
+     "kana": "ナン",
+     "romaji": "nan"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "みなみ",
+     "romaji": "minami"
+    }
+   ],
+   "pt": "sul",
+   "exemplo": {
+    "palavra": "南",
+    "leitura": "みなみ",
+    "romaji": "minami",
+    "pt": "sul"
+   }
+  },
+  {
+   "id": "kj-68",
+   "kanji": "万",
+   "on": [
+    {
+     "kana": "マン",
+     "romaji": "man"
+    },
+    {
+     "kana": "バン",
+     "romaji": "ban"
+    }
+   ],
+   "kun": [],
+   "pt": "dez mil",
+   "exemplo": {
+    "palavra": "一万円",
+    "leitura": "いちまんえん",
+    "romaji": "ichiman en",
+    "pt": "10 mil ienes"
+   }
+  },
+  {
+   "id": "kj-69",
+   "kanji": "毎",
+   "on": [
+    {
+     "kana": "マイ",
+     "romaji": "mai"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "ごと",
+     "romaji": "goto"
+    }
+   ],
+   "pt": "cada",
+   "exemplo": {
+    "palavra": "毎日",
+    "leitura": "まいにち",
+    "romaji": "mainichi",
+    "pt": "todo dia"
+   }
+  },
+  {
+   "id": "kj-70",
+   "kanji": "白",
+   "on": [
+    {
+     "kana": "ハク",
+     "romaji": "haku"
+    },
+    {
+     "kana": "ビャク",
+     "romaji": "byaku"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "しろ",
+     "romaji": "shiro"
+    },
+    {
+     "kana": "しろ(い)",
+     "romaji": "shiro(i)"
+    }
+   ],
+   "pt": "branco",
+   "exemplo": {
+    "palavra": "白い",
+    "leitura": "しろい",
+    "romaji": "shiroi",
+    "pt": "branco"
+   }
+  },
+  {
+   "id": "kj-71",
+   "kanji": "天",
+   "on": [
+    {
+     "kana": "テン",
+     "romaji": "ten"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "あめ",
+     "romaji": "ame"
+    },
+    {
+     "kana": "あま",
+     "romaji": "ama"
+    }
+   ],
+   "pt": "céu",
+   "exemplo": {
+    "palavra": "天気",
+    "leitura": "てんき",
+    "romaji": "tenki",
+    "pt": "tempo (clima)"
+   }
+  },
+  {
+   "id": "kj-72",
+   "kanji": "母",
+   "on": [
+    {
+     "kana": "ボ",
+     "romaji": "bo"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "はは",
+     "romaji": "haha"
+    }
+   ],
+   "pt": "mãe",
+   "exemplo": {
+    "palavra": "お母さん",
+    "leitura": "おかあさん",
+    "romaji": "okāsan",
+    "pt": "mãe (dos outros)"
+   }
+  },
+  {
+   "id": "kj-73",
+   "kanji": "火",
+   "on": [
+    {
+     "kana": "カ",
+     "romaji": "ka"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "ひ",
+     "romaji": "hi"
+    }
+   ],
+   "pt": "fogo",
+   "exemplo": {
+    "palavra": "火曜日",
+    "leitura": "かようび",
+    "romaji": "kayōbi",
+    "pt": "terça-feira"
+   }
+  },
+  {
+   "id": "kj-74",
+   "kanji": "右",
+   "on": [
+    {
+     "kana": "ウ",
+     "romaji": "u"
+    },
+    {
+     "kana": "ユウ",
+     "romaji": "yuu"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "みぎ",
+     "romaji": "migi"
+    }
+   ],
+   "pt": "direita",
+   "exemplo": {
+    "palavra": "右",
+    "leitura": "みぎ",
+    "romaji": "migi",
+    "pt": "direita"
+   }
+  },
+  {
+   "id": "kj-75",
+   "kanji": "読",
+   "on": [
+    {
+     "kana": "ドク",
+     "romaji": "doku"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "よ(む)",
+     "romaji": "yo(mu)"
+    }
+   ],
+   "pt": "ler",
+   "exemplo": {
+    "palavra": "読みます",
+    "leitura": "よみます",
+    "romaji": "yomimasu",
+    "pt": "leio"
+   }
+  },
+  {
+   "id": "kj-76",
+   "kanji": "友",
+   "on": [
+    {
+     "kana": "ユウ",
+     "romaji": "yuu"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "とも",
+     "romaji": "tomo"
+    }
+   ],
+   "pt": "amigo",
+   "exemplo": {
+    "palavra": "友だち",
+    "leitura": "ともだち",
+    "romaji": "tomodachi",
+    "pt": "amigo"
+   }
+  },
+  {
+   "id": "kj-77",
+   "kanji": "左",
+   "on": [
+    {
+     "kana": "サ",
+     "romaji": "sa"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "ひだり",
+     "romaji": "hidari"
+    }
+   ],
+   "pt": "esquerda",
+   "exemplo": {
+    "palavra": "左",
+    "leitura": "ひだり",
+    "romaji": "hidari",
+    "pt": "esquerda"
+   }
+  },
+  {
+   "id": "kj-78",
+   "kanji": "休",
+   "on": [
+    {
+     "kana": "キュウ",
+     "romaji": "kyuu"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "やす(む)",
+     "romaji": "yasu(mu)"
+    }
+   ],
+   "pt": "descansar",
+   "exemplo": {
+    "palavra": "休みます",
+    "leitura": "やすみます",
+    "romaji": "yasumimasu",
+    "pt": "descanso, tiro folga"
+   }
+  },
+  {
+   "id": "kj-79",
+   "kanji": "父",
+   "on": [
+    {
+     "kana": "フ",
+     "romaji": "fu"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "ちち",
+     "romaji": "chichi"
+    }
+   ],
+   "pt": "pai",
+   "exemplo": {
+    "palavra": "お父さん",
+    "leitura": "おとうさん",
+    "romaji": "otōsan",
+    "pt": "pai (dos outros)"
+   }
+  },
+  {
+   "id": "kj-80",
+   "kanji": "雨",
+   "on": [
+    {
+     "kana": "ウ",
+     "romaji": "u"
+    }
+   ],
+   "kun": [
+    {
+     "kana": "あめ",
+     "romaji": "ame"
+    }
+   ],
+   "pt": "chuva",
+   "exemplo": {
+    "palavra": "雨",
+    "leitura": "あめ",
+    "romaji": "ame",
+    "pt": "chuva"
+   }
+  }
+ ]
+}

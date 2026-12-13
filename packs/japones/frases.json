@@ -1,0 +1,990 @@
+{
+ "frases": [
+  {
+   "id": "c1",
+   "tema": "Cumprimentos",
+   "pergunta": {
+    "jp": "こんにちは！",
+    "romaji": "konnichiwa!",
+    "pt": "Olá! / Boa tarde!"
+   },
+   "respostas": [
+    {
+     "jp": "こんにちは！",
+     "romaji": "konnichiwa!",
+     "pt": "Olá!"
+    },
+    {
+     "jp": "こんにちは、[[げんき|元気]]ですか？",
+     "romaji": "konnichiwa, genki desu ka?",
+     "pt": "Olá, tudo bem?"
+    }
+   ],
+   "cards": [
+    "e-konnichiwa",
+    "e-genki"
+   ]
+  },
+  {
+   "id": "c2",
+   "tema": "Cumprimentos",
+   "pergunta": {
+    "jp": "おはようございます！",
+    "romaji": "ohayō gozaimasu!",
+    "pt": "Bom dia! (educado)"
+   },
+   "respostas": [
+    {
+     "jp": "おはようございます！",
+     "romaji": "ohayō gozaimasu!",
+     "pt": "Bom dia!"
+    },
+    {
+     "jp": "おはよう！",
+     "romaji": "ohayō!",
+     "pt": "Bom dia! (casual)"
+    }
+   ],
+   "cards": [
+    "e-ohayou"
+   ]
+  },
+  {
+   "id": "c3",
+   "tema": "Cumprimentos",
+   "pergunta": {
+    "jp": "こんばんは！",
+    "romaji": "konbanwa!",
+    "pt": "Boa noite! (ao encontrar alguém)"
+   },
+   "respostas": [
+    {
+     "jp": "こんばんは！",
+     "romaji": "konbanwa!",
+     "pt": "Boa noite!"
+    },
+    {
+     "jp": "こんばんは。[[きょう|今日]]は どうでしたか？",
+     "romaji": "konbanwa. kyō wa dō deshita ka?",
+     "pt": "Boa noite. Como foi o seu dia?"
+    }
+   ],
+   "cards": [
+    "e-konbanwa",
+    "v-kyou"
+   ]
+  },
+  {
+   "id": "c4",
+   "tema": "Cumprimentos",
+   "pergunta": {
+    "jp": "おやすみなさい。",
+    "romaji": "oyasuminasai.",
+    "pt": "Boa noite. (ao ir dormir)"
+   },
+   "respostas": [
+    {
+     "jp": "おやすみなさい。",
+     "romaji": "oyasuminasai.",
+     "pt": "Boa noite."
+    },
+    {
+     "jp": "おやすみ！ また あした。",
+     "romaji": "oyasumi! mata ashita.",
+     "pt": "Boa noite! Até amanhã."
+    }
+   ],
+   "cards": [
+    "e-oyasumi"
+   ]
+  },
+  {
+   "id": "c5",
+   "tema": "Cumprimentos",
+   "pergunta": {
+    "jp": "ありがとう！",
+    "romaji": "arigatō!",
+    "pt": "Obrigado!"
+   },
+   "respostas": [
+    {
+     "jp": "どういたしまして。",
+     "romaji": "dō itashimashite.",
+     "pt": "De nada."
+    },
+    {
+     "jp": "いいよ！",
+     "romaji": "ii yo!",
+     "pt": "Imagina! / De boa!"
+    },
+    {
+     "jp": "いえいえ。",
+     "romaji": "ieie.",
+     "pt": "Que nada."
+    }
+   ],
+   "cards": [
+    "v-arigatou",
+    "v-douitashimashite",
+    "v-ii-yo",
+    "v-ieie"
+   ]
+  },
+  {
+   "id": "c6",
+   "tema": "Cumprimentos",
+   "pergunta": {
+    "jp": "はじめまして。",
+    "romaji": "hajimemashite.",
+    "pt": "Muito prazer. (primeiro encontro)"
+   },
+   "respostas": [
+    {
+     "jp": "はじめまして。よろしく おねがいします。",
+     "romaji": "hajimemashite. yoroshiku onegaishimasu.",
+     "pt": "Muito prazer. Conto com você."
+    },
+    {
+     "jp": "こちらこそ、よろしく おねがいします。",
+     "romaji": "kochira koso, yoroshiku onegaishimasu.",
+     "pt": "O prazer é meu, conto com você também."
+    }
+   ],
+   "cards": [
+    "e-yoroshiku"
+   ]
+  },
+  {
+   "id": "k1",
+   "tema": "Como vai",
+   "pergunta": {
+    "jp": "[[げんき|元気]]ですか？",
+    "romaji": "genki desu ka?",
+    "pt": "Tudo bem? / Você está bem?"
+   },
+   "respostas": [
+    {
+     "jp": "はい、[[げんき|元気]]です。",
+     "romaji": "hai, genki desu.",
+     "pt": "Sim, estou bem."
+    },
+    {
+     "jp": "まあまあです。",
+     "romaji": "māmā desu.",
+     "pt": "Mais ou menos."
+    },
+    {
+     "jp": "ちょっと つかれています。",
+     "romaji": "chotto tsukarete imasu.",
+     "pt": "Estou um pouco cansado."
+    }
+   ],
+   "cards": [
+    "e-genki",
+    "v-genki-desu",
+    "v-maa-maa-desu",
+    "v-tsukarete-imasu"
+   ]
+  },
+  {
+   "id": "k2",
+   "tema": "Como vai",
+   "pergunta": {
+    "jp": "[[きょう|今日]]の [[きぶん|気分]]は？",
+    "romaji": "kyō no kibun wa?",
+    "pt": "Como você está se sentindo hoje?"
+   },
+   "respostas": [
+    {
+     "jp": "いいです。",
+     "romaji": "ii desu.",
+     "pt": "Estou bem."
+    },
+    {
+     "jp": "ねむいです。",
+     "romaji": "nemui desu.",
+     "pt": "Estou com sono."
+    },
+    {
+     "jp": "うれしいです。",
+     "romaji": "ureshii desu.",
+     "pt": "Estou feliz."
+    }
+   ],
+   "cards": [
+    "v-kyou-no-kibun",
+    "v-ii-desu",
+    "v-nemui-desu",
+    "v-ureshii-desu"
+   ]
+  },
+  {
+   "id": "k3",
+   "tema": "Como vai",
+   "pergunta": {
+    "jp": "ちょうしは どうですか？",
+    "romaji": "chōshi wa dō desu ka?",
+    "pt": "Como você está? / Como vão as coisas?"
+   },
+   "respostas": [
+    {
+     "jp": "ちょうしが いいです。",
+     "romaji": "chōshi ga ii desu.",
+     "pt": "Estou bem, em boa forma."
+    },
+    {
+     "jp": "ちょうしが わるいです。",
+     "romaji": "chōshi ga warui desu.",
+     "pt": "Não estou muito bem."
+    }
+   ],
+   "cards": [
+    "v-choushi-wa-dou-desu-ka",
+    "v-choushi-ga-ii-desu",
+    "v-choushi-ga-warui"
+   ]
+  },
+  {
+   "id": "k4",
+   "tema": "Como vai",
+   "pergunta": {
+    "jp": "だいじょうぶですか？",
+    "romaji": "daijōbu desu ka?",
+    "pt": "Tudo certo? / Você está bem?"
+   },
+   "respostas": [
+    {
+     "jp": "はい、だいじょうぶです。",
+     "romaji": "hai, daijōbu desu.",
+     "pt": "Sim, está tudo bem."
+    },
+    {
+     "jp": "ちょっと だるいです。",
+     "romaji": "chotto darui desu.",
+     "pt": "Estou meio mole, com o corpo pesado."
+    }
+   ],
+   "cards": [
+    "v-darui-desu"
+   ]
+  },
+  {
+   "id": "n1",
+   "tema": "Nome",
+   "pergunta": {
+    "jp": "お[[なまえ|名前]]は [[なん|何]]ですか？",
+    "romaji": "o-namae wa nan desu ka?",
+    "pt": "Qual é o seu nome?"
+   },
+   "respostas": [
+    {
+     "jp": "わたしの [[なまえ|名前]]は ゆうだいです。",
+     "romaji": "watashi no namae wa Yūdai desu.",
+     "pt": "Meu nome é Yūdai."
+    },
+    {
+     "jp": "とうりゅうです。",
+     "romaji": "Tōryū desu.",
+     "pt": "Sou Tōryū."
+    }
+   ],
+   "cards": [
+    "v-watashi",
+    "v-nan-desu-ka"
+   ]
+  },
+  {
+   "id": "n2",
+   "tema": "Nome",
+   "pergunta": {
+    "jp": "[[なん|何]]さいですか？",
+    "romaji": "nan sai desu ka?",
+    "pt": "Quantos anos você tem?"
+   },
+   "respostas": [
+    {
+     "jp": "[[にじゅうご|二十五]]さいです。",
+     "romaji": "nijūgo sai desu.",
+     "pt": "Tenho 25 anos."
+    },
+    {
+     "jp": "ひみつです。",
+     "romaji": "himitsu desu.",
+     "pt": "É segredo."
+    }
+   ],
+   "cards": []
+  },
+  {
+   "id": "n3",
+   "tema": "Nome",
+   "pergunta": {
+    "jp": "どこから [[き|来]]ましたか？",
+    "romaji": "doko kara kimashita ka?",
+    "pt": "De onde você é? (lit. de onde você veio?)"
+   },
+   "respostas": [
+    {
+     "jp": "ブラジルから [[き|来]]ました。",
+     "romaji": "burajiru kara kimashita.",
+     "pt": "Vim do Brasil."
+    },
+    {
+     "jp": "ブラジル[[じん|人]]です。",
+     "romaji": "burajirujin desu.",
+     "pt": "Sou brasileiro."
+    }
+   ],
+   "cards": []
+  },
+  {
+   "id": "n4",
+   "tema": "Nome",
+   "pergunta": {
+    "jp": "[[にほんご|日本語]]が [[わ|分]]かりますか？",
+    "romaji": "nihongo ga wakarimasu ka?",
+    "pt": "Você entende japonês?"
+   },
+   "respostas": [
+    {
+     "jp": "すこし [[わ|分]]かります。",
+     "romaji": "sukoshi wakarimasu.",
+     "pt": "Entendo um pouco."
+    },
+    {
+     "jp": "いいえ、まだ [[わ|分]]かりません。",
+     "romaji": "iie, mada wakarimasen.",
+     "pt": "Não, ainda não entendo."
+    }
+   ],
+   "cards": [
+    "v-nihongo",
+    "v-wakarimashita"
+   ]
+  },
+  {
+   "id": "n5",
+   "tema": "Nome",
+   "pergunta": {
+    "jp": "[[にほんご|日本語]]の べんきょうは どうですか？",
+    "romaji": "nihongo no benkyō wa dō desu ka?",
+    "pt": "Como está o estudo de japonês?"
+   },
+   "respostas": [
+    {
+     "jp": "たのしいです！",
+     "romaji": "tanoshii desu!",
+     "pt": "Está divertido!"
+    },
+    {
+     "jp": "むずかしいです。",
+     "romaji": "muzukashii desu.",
+     "pt": "Está difícil."
+    },
+    {
+     "jp": "がんばっています！",
+     "romaji": "ganbatte imasu!",
+     "pt": "Estou me esforçando!"
+    }
+   ],
+   "cards": [
+    "v-nihongo-no-benkyou-wa-dou-desu-ka",
+    "v-benkyou",
+    "v-ganbatte"
+   ]
+  },
+  {
+   "id": "g1",
+   "tema": "Gostos",
+   "pergunta": {
+    "jp": "[[なに|何]]が すきですか？",
+    "romaji": "nani ga suki desu ka?",
+    "pt": "Do que você gosta?"
+   },
+   "respostas": [
+    {
+     "jp": "アニメが すきです。",
+     "romaji": "anime ga suki desu.",
+     "pt": "Gosto de anime."
+    },
+    {
+     "jp": "[[にほん|日本]]の おんがくが すきです。",
+     "romaji": "nihon no ongaku ga suki desu.",
+     "pt": "Gosto de música japonesa."
+    }
+   ],
+   "cards": []
+  },
+  {
+   "id": "g2",
+   "tema": "Gostos",
+   "pergunta": {
+    "jp": "しゅみは [[なん|何]]ですか？",
+    "romaji": "shumi wa nan desu ka?",
+    "pt": "Qual é o seu hobby?"
+   },
+   "respostas": [
+    {
+     "jp": "アニメを [[み|見]]ることです。",
+     "romaji": "anime o miru koto desu.",
+     "pt": "É assistir anime."
+    },
+    {
+     "jp": "ゲームです。",
+     "romaji": "gēmu desu.",
+     "pt": "É videogame."
+    },
+    {
+     "jp": "えを かくことです。",
+     "romaji": "e o kaku koto desu.",
+     "pt": "É desenhar."
+    }
+   ],
+   "cards": [
+    "v-e"
+   ]
+  },
+  {
+   "id": "g3",
+   "tema": "Gostos",
+   "pergunta": {
+    "jp": "どんな アニメが すきですか？",
+    "romaji": "donna anime ga suki desu ka?",
+    "pt": "De que tipo de anime você gosta?"
+   },
+   "respostas": [
+    {
+     "jp": "アクションが すきです。",
+     "romaji": "akushon ga suki desu.",
+     "pt": "Gosto de ação."
+    },
+    {
+     "jp": "ファンタジーが すきです。",
+     "romaji": "fantajī ga suki desu.",
+     "pt": "Gosto de fantasia."
+    }
+   ],
+   "cards": []
+  },
+  {
+   "id": "g4",
+   "tema": "Gostos",
+   "pergunta": {
+    "jp": "[[いま|今]]、[[なに|何]]を [[み|見]]ていますか？",
+    "romaji": "ima, nani o mite imasu ka?",
+    "pt": "O que você está assistindo agora?"
+   },
+   "respostas": [
+    {
+     "jp": "ワンピースを [[み|見]]ています。",
+     "romaji": "wanpīsu o mite imasu.",
+     "pt": "Estou assistindo One Piece."
+    },
+    {
+     "jp": "[[なに|何]]も [[み|見]]ていません。",
+     "romaji": "nani mo mite imasen.",
+     "pt": "Não estou assistindo nada."
+    }
+   ],
+   "cards": []
+  },
+  {
+   "id": "g5",
+   "tema": "Gostos",
+   "pergunta": {
+    "jp": "どんな おんがくを [[き|聞]]きますか？",
+    "romaji": "donna ongaku o kikimasu ka?",
+    "pt": "Que tipo de música você ouve?"
+   },
+   "respostas": [
+    {
+     "jp": "J-POPを [[き|聞]]きます。",
+     "romaji": "J-POP o kikimasu.",
+     "pt": "Ouço J-pop."
+    },
+    {
+     "jp": "アニソンを よく [[き|聞]]きます。",
+     "romaji": "anison o yoku kikimasu.",
+     "pt": "Ouço muita música de anime."
+    }
+   ],
+   "cards": []
+  },
+  {
+   "id": "g6",
+   "tema": "Gostos",
+   "pergunta": {
+    "jp": "すきな いろは [[なん|何]]ですか？",
+    "romaji": "suki na iro wa nan desu ka?",
+    "pt": "Qual é a sua cor favorita?"
+   },
+   "respostas": [
+    {
+     "jp": "オレンジです。",
+     "romaji": "orenji desu.",
+     "pt": "É laranja."
+    },
+    {
+     "jp": "だいだいいろです！",
+     "romaji": "daidaiiro desu!",
+     "pt": "É laranja! (palavra japonesa)"
+    }
+   ],
+   "cards": [
+    "v-orenji",
+    "v-daidaiiro"
+   ]
+  },
+  {
+   "id": "g7",
+   "tema": "Gostos",
+   "pergunta": {
+    "jp": "[[にほん|日本]]に [[い|行]]きたいですか？",
+    "romaji": "nihon ni ikitai desu ka?",
+    "pt": "Você quer ir ao Japão?"
+   },
+   "respostas": [
+    {
+     "jp": "はい、[[い|行]]きたいです！",
+     "romaji": "hai, ikitai desu!",
+     "pt": "Sim, quero ir!"
+    },
+    {
+     "jp": "いつか [[い|行]]きたいです。",
+     "romaji": "itsuka ikitai desu.",
+     "pt": "Quero ir algum dia."
+    }
+   ],
+   "cards": []
+  },
+  {
+   "id": "a1",
+   "tema": "Anime e música",
+   "pergunta": {
+    "jp": "すきな キャラクターは だれですか？",
+    "romaji": "suki na kyarakutā wa dare desu ka?",
+    "pt": "Quem é o seu personagem favorito?"
+   },
+   "respostas": [
+    {
+     "jp": "ルフィです。",
+     "romaji": "rufi desu.",
+     "pt": "É o Luffy."
+    },
+    {
+     "jp": "ナルトが すきです。",
+     "romaji": "naruto ga suki desu.",
+     "pt": "Gosto do Naruto."
+    }
+   ],
+   "cards": [
+    "v-kyarakutaa"
+   ]
+  },
+  {
+   "id": "a2",
+   "tema": "Anime e música",
+   "pergunta": {
+    "jp": "アニメを [[にほんご|日本語]]で [[み|見]]ますか？",
+    "romaji": "anime o nihongo de mimasu ka?",
+    "pt": "Você assiste anime em japonês?"
+   },
+   "respostas": [
+    {
+     "jp": "はい、[[にほんご|日本語]]で [[み|見]]ます。",
+     "romaji": "hai, nihongo de mimasu.",
+     "pt": "Sim, assisto em japonês."
+    },
+    {
+     "jp": "じまくで [[み|見]]ます。",
+     "romaji": "jimaku de mimasu.",
+     "pt": "Assisto com legenda."
+    }
+   ],
+   "cards": []
+  },
+  {
+   "id": "a3",
+   "tema": "Anime e música",
+   "pergunta": {
+    "jp": "カラオケが すきですか？",
+    "romaji": "karaoke ga suki desu ka?",
+    "pt": "Você gosta de karaokê?"
+   },
+   "respostas": [
+    {
+     "jp": "だいすきです！",
+     "romaji": "daisuki desu!",
+     "pt": "Adoro!"
+    },
+    {
+     "jp": "あまり すきじゃないです。",
+     "romaji": "amari suki ja nai desu.",
+     "pt": "Não gosto muito."
+    }
+   ],
+   "cards": []
+  },
+  {
+   "id": "f1",
+   "tema": "Comida",
+   "pergunta": {
+    "jp": "[[なに|何]]を [[た|食]]べたいですか？",
+    "romaji": "nani o tabetai desu ka?",
+    "pt": "O que você quer comer?"
+   },
+   "respostas": [
+    {
+     "jp": "ラーメンを [[た|食]]べたいです。",
+     "romaji": "rāmen o tabetai desu.",
+     "pt": "Quero comer lámen."
+    },
+    {
+     "jp": "すしが [[た|食]]べたいです。",
+     "romaji": "sushi ga tabetai desu.",
+     "pt": "Quero comer sushi."
+    }
+   ],
+   "cards": []
+  },
+  {
+   "id": "f2",
+   "tema": "Comida",
+   "pergunta": {
+    "jp": "[[にほん|日本]]の [[た|食]]べもので [[なに|何]]が すきですか？",
+    "romaji": "nihon no tabemono de nani ga suki desu ka?",
+    "pt": "De qual comida japonesa você gosta?"
+   },
+   "respostas": [
+    {
+     "jp": "すしが すきです。",
+     "romaji": "sushi ga suki desu.",
+     "pt": "Gosto de sushi."
+    },
+    {
+     "jp": "ラーメンが いちばん すきです。",
+     "romaji": "rāmen ga ichiban suki desu.",
+     "pt": "Gosto mais de lámen."
+    }
+   ],
+   "cards": []
+  },
+  {
+   "id": "f3",
+   "tema": "Comida",
+   "pergunta": {
+    "jp": "もう [[た|食]]べましたか？",
+    "romaji": "mō tabemashita ka?",
+    "pt": "Você já comeu?"
+   },
+   "respostas": [
+    {
+     "jp": "はい、[[た|食]]べました。",
+     "romaji": "hai, tabemashita.",
+     "pt": "Sim, já comi."
+    },
+    {
+     "jp": "いいえ、まだです。",
+     "romaji": "iie, mada desu.",
+     "pt": "Não, ainda não."
+    }
+   ],
+   "cards": []
+  },
+  {
+   "id": "f4",
+   "tema": "Comida",
+   "pergunta": {
+    "jp": "おなかが すきましたか？",
+    "romaji": "onaka ga sukimashita ka?",
+    "pt": "Está com fome?"
+   },
+   "respostas": [
+    {
+     "jp": "はい、ペコペコです！",
+     "romaji": "hai, pekopeko desu!",
+     "pt": "Sim, morrendo de fome!"
+    },
+    {
+     "jp": "いいえ、だいじょうぶです。",
+     "romaji": "iie, daijōbu desu.",
+     "pt": "Não, estou bem."
+    }
+   ],
+   "cards": []
+  },
+  {
+   "id": "f5",
+   "tema": "Comida",
+   "pergunta": {
+    "jp": "いただきます！",
+    "romaji": "itadakimasu!",
+    "pt": "Bom apetite! (antes de comer)"
+   },
+   "respostas": [
+    {
+     "jp": "いただきます！",
+     "romaji": "itadakimasu!",
+     "pt": "Bom apetite!"
+    },
+    {
+     "jp": "どうぞ、めしあがれ。",
+     "romaji": "dōzo, meshiagare.",
+     "pt": "Pode comer, bom apetite! (quem serve)"
+    }
+   ],
+   "cards": [
+    "e-itadakimasu"
+   ]
+  },
+  {
+   "id": "w1",
+   "tema": "Tempo",
+   "pergunta": {
+    "jp": "[[きょう|今日]]の [[てんき|天気]]は どうですか？",
+    "romaji": "kyō no tenki wa dō desu ka?",
+    "pt": "Como está o tempo hoje?"
+   },
+   "respostas": [
+    {
+     "jp": "いい [[てんき|天気]]です。",
+     "romaji": "ii tenki desu.",
+     "pt": "Está um dia bonito."
+    },
+    {
+     "jp": "[[あめ|雨]]です。",
+     "romaji": "ame desu.",
+     "pt": "Está chovendo."
+    },
+    {
+     "jp": "あついです。",
+     "romaji": "atsui desu.",
+     "pt": "Está quente."
+    }
+   ],
+   "cards": [
+    "v-kyou"
+   ]
+  },
+  {
+   "id": "w2",
+   "tema": "Tempo",
+   "pergunta": {
+    "jp": "あついですね。",
+    "romaji": "atsui desu ne.",
+    "pt": "Está quente, né?"
+   },
+   "respostas": [
+    {
+     "jp": "そうですね。",
+     "romaji": "sō desu ne.",
+     "pt": "Pois é."
+    },
+    {
+     "jp": "ほんとうに あついですね。",
+     "romaji": "hontō ni atsui desu ne.",
+     "pt": "Está quente mesmo."
+    }
+   ],
+   "cards": [
+    "v-sou-desu-ne"
+   ]
+  },
+  {
+   "id": "w3",
+   "tema": "Tempo",
+   "pergunta": {
+    "jp": "[[あめ|雨]]が ふっていますか？",
+    "romaji": "ame ga futte imasu ka?",
+    "pt": "Está chovendo?"
+   },
+   "respostas": [
+    {
+     "jp": "はい、ふっています。",
+     "romaji": "hai, futte imasu.",
+     "pt": "Sim, está chovendo."
+    },
+    {
+     "jp": "いいえ、ふっていません。",
+     "romaji": "iie, futte imasen.",
+     "pt": "Não, não está chovendo."
+    }
+   ],
+   "cards": []
+  },
+  {
+   "id": "w4",
+   "tema": "Tempo",
+   "pergunta": {
+    "jp": "さむいですか？",
+    "romaji": "samui desu ka?",
+    "pt": "Você está com frio?"
+   },
+   "respostas": [
+    {
+     "jp": "すこし さむいです。",
+     "romaji": "sukoshi samui desu.",
+     "pt": "Um pouco."
+    },
+    {
+     "jp": "いいえ、さむくないです。",
+     "romaji": "iie, samukunai desu.",
+     "pt": "Não, não estou com frio."
+    }
+   ],
+   "cards": []
+  },
+  {
+   "id": "d1",
+   "tema": "Dia a dia",
+   "pergunta": {
+    "jp": "[[いま|今]] [[なんじ|何時]]ですか？",
+    "romaji": "ima nanji desu ka?",
+    "pt": "Que horas são agora?"
+   },
+   "respostas": [
+    {
+     "jp": "[[さんじ|三時]]です。",
+     "romaji": "sanji desu.",
+     "pt": "São três horas."
+    },
+    {
+     "jp": "[[ごご|午後]] [[くじ|九時]]です。",
+     "romaji": "gogo kuji desu.",
+     "pt": "São nove da noite."
+    }
+   ],
+   "cards": []
+  },
+  {
+   "id": "d2",
+   "tema": "Dia a dia",
+   "pergunta": {
+    "jp": "[[まいにち|毎日]] [[にほんご|日本語]]を べんきょうしますか？",
+    "romaji": "mainichi nihongo o benkyō shimasu ka?",
+    "pt": "Você estuda japonês todo dia?"
+   },
+   "respostas": [
+    {
+     "jp": "はい、[[まいにち|毎日]] べんきょうします。",
+     "romaji": "hai, mainichi benkyō shimasu.",
+     "pt": "Sim, estudo todo dia."
+    },
+    {
+     "jp": "ときどき べんきょうします。",
+     "romaji": "tokidoki benkyō shimasu.",
+     "pt": "Estudo às vezes."
+    }
+   ],
+   "cards": [
+    "v-benkyou"
+   ]
+  },
+  {
+   "id": "d3",
+   "tema": "Dia a dia",
+   "pergunta": {
+    "jp": "いっしょに べんきょうしましょう！",
+    "romaji": "issho ni benkyō shimashō!",
+    "pt": "Vamos estudar juntos!"
+   },
+   "respostas": [
+    {
+     "jp": "はい、そうしましょう！",
+     "romaji": "hai, sō shimashō!",
+     "pt": "Sim, vamos!"
+    },
+    {
+     "jp": "いいですね！",
+     "romaji": "ii desu ne!",
+     "pt": "Boa ideia!"
+    }
+   ],
+   "cards": [
+    "v-issho-ni-benkyou-shimashou",
+    "v-hai-sou-shimashou"
+   ]
+  },
+  {
+   "id": "d4",
+   "tema": "Dia a dia",
+   "pergunta": {
+    "jp": "[[やす|休]]みの [[ひ|日]]は [[なに|何]]を しますか？",
+    "romaji": "yasumi no hi wa nani o shimasu ka?",
+    "pt": "O que você faz no dia de folga?"
+   },
+   "respostas": [
+    {
+     "jp": "アニメを [[み|見]]ます。",
+     "romaji": "anime o mimasu.",
+     "pt": "Assisto anime."
+    },
+    {
+     "jp": "ゆっくり [[やす|休]]みます。",
+     "romaji": "yukkuri yasumimasu.",
+     "pt": "Descanso com calma."
+    },
+    {
+     "jp": "[[とも|友]]だちと あそびます。",
+     "romaji": "tomodachi to asobimasu.",
+     "pt": "Saio com os amigos."
+    }
+   ],
+   "cards": []
+  },
+  {
+   "id": "d5",
+   "tema": "Dia a dia",
+   "pergunta": {
+    "jp": "[[なに|何]]を していますか？",
+    "romaji": "nani o shite imasu ka?",
+    "pt": "O que você está fazendo?"
+   },
+   "respostas": [
+    {
+     "jp": "ひまです。",
+     "romaji": "hima desu.",
+     "pt": "Estou à toa."
+    },
+    {
+     "jp": "[[にほんご|日本語]]を べんきょうしています。",
+     "romaji": "nihongo o benkyō shite imasu.",
+     "pt": "Estou estudando japonês."
+    },
+    {
+     "jp": "[[ほん|本]]を [[よ|読]]んでいます。",
+     "romaji": "hon o yonde imasu.",
+     "pt": "Estou lendo um livro."
+    }
+   ],
+   "cards": [
+    "v-hima-desu"
+   ]
+  },
+  {
+   "id": "d6",
+   "tema": "Dia a dia",
+   "pergunta": {
+    "jp": "これは [[なん|何]]ですか？",
+    "romaji": "kore wa nan desu ka?",
+    "pt": "O que é isto?"
+   },
+   "respostas": [
+    {
+     "jp": "それは [[ほん|本]]です。",
+     "romaji": "sore wa hon desu.",
+     "pt": "Isso é um livro."
+    },
+    {
+     "jp": "それは [[くるま|車]]です。",
+     "romaji": "sore wa kuruma desu.",
+     "pt": "Isso é um carro."
+    }
+   ],
+   "cards": [
+    "v-kore",
+    "v-nan-desu-ka"
+   ]
+  }
+ ]
+}
