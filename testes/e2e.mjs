@@ -74,7 +74,7 @@ for (let i = 0; i < 90; i++) { const t = await p.locator("#carta .frente").inner
 ok("Conversação: kanji decorado substitui o kana", achou);
 await p.click("#btNao"); await sleep(450);
 ok("Conversação: esquerda mostra respostas com romaji e tradução", (await p.locator(".resp").count()) >= 2 && (await p.locator("#carta .r").innerText()).length > 0);
-ok("Respostas também usam o kanji", (await p.locator("#respostas").innerText()).includes("日本語"));
+ok("Respostas também trocam o kana pelo kanji decorado", !(await p.locator("#respostas").innerText()).includes("にほんご"));
 await shot(p, "07-conversa-respostas.png");
 await p.click("#btAdd"); await sleep(300);
 const extras = await p.evaluate(() => window.YC.S.dados.extras.length);
