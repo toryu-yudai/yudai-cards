@@ -32,3 +32,4 @@ a{color:var(--lj2)}button{font:inherit;color:inherit;cursor:pointer}
 .erro{color:#ff9b9e}.sucesso{color:#7ee2a8}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#2a2a33;border:1px solid var(--lj);padding:10px 16px;border-radius:12px;z-index:9;font-size:14px;animation:sobe .2s}
 .stat{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid #2a2a33}
+.apoio{margin:26px 16px 4px;padding:12px 14px;text-align:center;color:var(--tx2);font-size:13px;border-top:1px solid #2c2c35}.apoio b{display:block;font-weight:600;color:#c8c2bc;font-size:13px}.apoio .pix{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin:6px 0 4px}.apoio .bt-copia{background:transparent;border:1px solid var(--lj);color:var(--lj2);border-radius:999px;padding:5px 12px;font-size:12px}.apoio small{font-size:12px}

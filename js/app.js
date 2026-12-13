@@ -53,7 +53,17 @@ function home() {
     "</div>" +
     '<div class="linha"><button class="bt" data-ir="importar">📥 Importar .apkg</button><button class="bt" data-ir="progresso">📊 Progresso e backup</button></div>' +
     '<div class="contato"><h2>Sugestões, feedbacks e parcerias:</h2><p><a href="' + CONTATO.whatsapp + '" target="_blank" rel="noopener">' + CONTATO.whatsappTexto + '</a></p><p><a href="mailto:' + CONTATO.email + '">' + CONTATO.email + "</a></p></div>" +
+    '<div class="apoio" id="apoio"><b>Me apoie a continuar melhorando:</b><div class="pix"><span>Pix (celular): (44) 98850-7754</span><button class="bt-copia" id="btCopia" data-chave="44988507754">Copiar chave</button></div><small id="copiaMsg" aria-live="polite">Qualquer valor já ajuda 🧡</small></div>' +
     '<div class="rodape">Criado por Daniel Isamu · Yūdai Cards</div>';
+  document.getElementById("btCopia").onclick = async (e) => {
+    const chave = e.currentTarget.dataset.chave; let ok = false;
+    try { await navigator.clipboard.writeText(chave); ok = true; } catch {
+      try { const t = document.createElement("textarea"); t.value = chave; t.setAttribute("readonly", ""); t.style.position = "fixed"; t.style.opacity = "0"; document.body.appendChild(t); t.select(); ok = document.execCommand("copy"); t.remove(); } catch {}
+    }
+    const m = document.getElementById("copiaMsg"); if (!m) return;
+    m.textContent = ok ? "Chave copiada!" : "Não consegui copiar. A chave é 44988507754.";
+    setTimeout(() => { if (m.isConnected) m.textContent = "Qualquer valor já ajuda 🧡"; }, 2500);
+  };
   $app.querySelectorAll("[data-ir]").forEach((b) => (b.onclick = () => (location.hash = "#/" + b.dataset.ir)));
   window.LAB_INSTALAR && window.LAB_INSTALAR.atualiza();
 }

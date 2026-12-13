@@ -1,7 +1,7 @@
 /* Service worker do Yūdai Cards: guarda o app inteiro para funcionar offline.
    Para publicar uma versão nova, troque VERSAO (o cache antigo é apagado ao ativar)
    e, se criar arquivos novos, coloque-os em ARQUIVOS. */
-const VERSAO = "v1";
+const VERSAO = "v2";
 const CACHE = "yudai-cards-" + VERSAO;
 const ARQUIVOS = [
   "/", "/index.html", "/manifest.json", "/css/app.css",
