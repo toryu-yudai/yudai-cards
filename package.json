@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "python3 -m http.server 8080",
     "validar": "node tools/validar-pack.mjs packs/japones",
-    "teste": "node testes/e2e.mjs http://localhost:8080"
+    "teste": "node testes/mescla.test.mjs && node testes/e2e.mjs http://localhost:8080 && node testes/nuvem.mjs http://localhost:8080"
   },
   "devDependencies": { "playwright-core": "^1.49.0" },
   "license": "MIT"
