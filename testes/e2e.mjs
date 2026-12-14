@@ -1,4 +1,5 @@
 // Teste ponta a ponta no tamanho de celular (Chrome headless via playwright-core).
+// Com o Firebase configurado, os testes de login conferem o caminho com nuvem (sem criar contas).
 // Uso: node testes/e2e.mjs <url-base> [pasta-prints] [apkg]
 import { createRequire } from "node:module"; import fs from "node:fs"; import zlib from "node:zlib"; import path from "node:path";
 const require = createRequire(import.meta.url);
@@ -34,10 +35,16 @@ ok("home com 4 modos", (await p.locator(".modo").count()) === 4);
 ok("contatos no rodapé", (await p.locator(".contato").innerText()).includes("98850-7754"));
 ok("botão instalar visível (Chrome Android)", await p.isVisible("[data-instalar]"));
 // sem nuvem-config.js: login aparece como "em breve" e o Firebase nem é baixado
-ok("sem configuração: login 'em breve', sem botão Entrar", await p.isVisible("#nuvemBreve") && !(await p.isVisible("#btEntrar")));
+const comNuvem = await p.evaluate(() => window.YC.N.ativa);
+if (comNuvem) {
+  await p.waitForSelector("#btEntrar", { timeout: 15000 }).catch(() => {});
+  ok("com configuração: botão Entrar e sem 'em breve'", await p.isVisible("#btEntrar") && !(await p.isVisible("#nuvemBreve")));
+} else ok("sem configuração: login 'em breve', sem botão Entrar", await p.isVisible("#nuvemBreve") && !(await p.isVisible("#btEntrar")));
 ok("link da Política de Privacidade na tela inicial", (await p.getAttribute("#linkPrivacidade", "href")) === "privacidade.html");
 await p.goto(BASE + "/#/entrar"); await sleep(300);
-ok("sem configuração: #/entrar volta para a tela inicial", await p.isVisible(".modos"));
+if (comNuvem) ok("com configuração: #/entrar abre a tela de login", await p.isVisible("#btGoogle"));
+else ok("sem configuração: #/entrar volta para a tela inicial", await p.isVisible(".modos"));
+await p.goto(BASE + "/"); await p.waitForSelector(".modos");
 
 // ---- Estudo
 await p.click('[data-ir="estudo"]'); await p.waitForSelector("#carta");
@@ -123,7 +130,10 @@ await ctx.setOffline(true);
 let off = false; try { await p.reload({ waitUntil: "load" }); await p.waitForSelector(".modos", { timeout: 8000 }); await p.goto(BASE + "/#/kanji"); await p.waitForSelector("#carta", { timeout: 8000 }); off = true; } catch (e) {}
 ok("funciona offline depois do primeiro acesso", off);
 await ctx.setOffline(false);
-ok("sem configuração: nenhum pedido ao Firebase", pedidosFirebase.length === 0, pedidosFirebase.join(" "));
+if (comNuvem) {
+  // o SDK e o Auth podem ser pedidos; o cadastro é testado em testes/real-firebase.mjs contra o projeto de verdade
+  ok("com configuração: SDK do Firebase baixado", pedidosFirebase.some((u) => u.includes("gstatic.com/firebasejs")), pedidosFirebase.length + " pedidos");
+} else ok("sem configuração: nenhum pedido ao Firebase", pedidosFirebase.length === 0, pedidosFirebase.join(" "));
 ok("sem erros de JavaScript", erros.length === 0, erros.join(" | "));
 await ctx.close();
 
