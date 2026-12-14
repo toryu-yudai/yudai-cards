@@ -26,12 +26,18 @@ const reg = (p, tipo, id) => p.evaluate(([t, i]) => window.YC.S.dados[t][i] || n
 const nav = await chromium.launch({ executablePath: CHROME, args: ["--no-sandbox"] });
 const ctx = await nav.newContext({ viewport: { width: 412, height: 915 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, userAgent: UA_CHROME, acceptDownloads: true });
 const p = await ctx.newPage(); const erros = []; p.on("pageerror", (e) => erros.push(e.message));
+const pedidosFirebase = []; p.on("request", (r) => { if (["gstatic.com/firebasejs", "googleapis.com", "firebaseapp.com"].some((h) => r.url().includes(h))) pedidosFirebase.push(r.url()); });
 await p.goto(BASE + "/", { waitUntil: "networkidle" }); await p.waitForSelector(".modos");
 await p.evaluate(() => localStorage.clear()); await p.reload({ waitUntil: "networkidle" }); await p.waitForSelector(".modos");
 await shot(p, "01-home.png");
 ok("home com 4 modos", (await p.locator(".modo").count()) === 4);
 ok("contatos no rodapé", (await p.locator(".contato").innerText()).includes("98850-7754"));
 ok("botão instalar visível (Chrome Android)", await p.isVisible("[data-instalar]"));
+// sem nuvem-config.js: login aparece como "em breve" e o Firebase nem é baixado
+ok("sem configuração: login 'em breve', sem botão Entrar", await p.isVisible("#nuvemBreve") && !(await p.isVisible("#btEntrar")));
+ok("link da Política de Privacidade na tela inicial", (await p.getAttribute("#linkPrivacidade", "href")) === "privacidade.html");
+await p.goto(BASE + "/#/entrar"); await sleep(300);
+ok("sem configuração: #/entrar volta para a tela inicial", await p.isVisible(".modos"));
 
 // ---- Estudo
 await p.click('[data-ir="estudo"]'); await p.waitForSelector("#carta");
@@ -117,6 +123,7 @@ await ctx.setOffline(true);
 let off = false; try { await p.reload({ waitUntil: "load" }); await p.waitForSelector(".modos", { timeout: 8000 }); await p.goto(BASE + "/#/kanji"); await p.waitForSelector("#carta", { timeout: 8000 }); off = true; } catch (e) {}
 ok("funciona offline depois do primeiro acesso", off);
 await ctx.setOffline(false);
+ok("sem configuração: nenhum pedido ao Firebase", pedidosFirebase.length === 0, pedidosFirebase.join(" "));
 ok("sem erros de JavaScript", erros.length === 0, erros.join(" | "));
 await ctx.close();
 

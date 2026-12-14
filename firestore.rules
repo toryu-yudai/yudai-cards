@@ -1,0 +1,57 @@
+rules_version = '2';
+// Regras do Firestore do Yūdai Cards. Cada pessoa só lê e grava os próprios documentos; o resto é negado.
+//   users/{uid}                 perfil (idade, aceite da política e, para menores, a autorização do responsável)
+//   users/{uid}/packs/{packId}  progresso de um pack (o JSON do progresso no campo "dados")
+// Como publicar: veja docs/FIREBASE.md.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function dono(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    function perfilValido() {
+      let d = request.resource.data;
+      return d.keys().hasAll(['createdAt', 'policyVersion', 'acceptedAt', 'ageGroup'])
+        && d.keys().hasOnly(['createdAt', 'policyVersion', 'acceptedAt', 'ageGroup', 'guardianName', 'guardianConsent', 'guardianConsentAt'])
+        && d.createdAt is timestamp
+        && d.acceptedAt is timestamp
+        && d.policyVersion is string && d.policyVersion.size() > 0 && d.policyVersion.size() <= 10
+        && (
+          (d.ageGroup == 'adulto'
+            && !d.keys().hasAny(['guardianName', 'guardianConsent', 'guardianConsentAt']))
+          ||
+          // menor de 18: a conta só existe com a autorização do responsável
+          (d.ageGroup == 'menor'
+            && d.guardianConsent == true
+            && d.guardianName is string && d.guardianName.size() >= 1 && d.guardianName.size() <= 80
+            && d.guardianConsentAt is timestamp)
+        );
+    }
+
+    function packValido(packId) {
+      let d = request.resource.data;
+      return packId.size() <= 64
+        && d.keys().hasAll(['versao', 'dados', 'atualizado'])
+        && d.keys().hasOnly(['versao', 'dados', 'atualizado', 'app', 'alteradoEm'])
+        && d.versao is int && d.versao >= 1 && d.versao <= 100
+        && d.dados is string && d.dados.size() <= 900000
+        && d.atualizado is number
+        && (!('app' in d) || (d.app is string && d.app.size() <= 20))
+        && (!('alteradoEm' in d) || d.alteradoEm is timestamp);
+    }
+
+    match /users/{uid} {
+      allow get, delete: if dono(uid);
+      allow create, update: if dono(uid) && perfilValido();
+
+      match /packs/{packId} {
+        allow get, list, delete: if dono(uid);
+        // só grava progresso quem já ativou a conta (perfil criado com idade e política aceitas)
+        allow create, update: if dono(uid)
+          && exists(/databases/$(database)/documents/users/$(uid))
+          && packValido(packId);
+      }
+    }
+  }
+}

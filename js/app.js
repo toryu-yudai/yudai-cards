@@ -4,11 +4,14 @@ import { renderiza, semMarcas } from "./core/marcacao.js";
 import { filaEstudo, filaReforco, reinsere, embaralha } from "./core/agenda.js";
 import { arrastavel } from "./ui/swipe.js";
 import { lerApkg, adivinha } from "./core/apkg.js";
+import { criaNuvem } from "./core/nuvem.js";
+import { blocoHome, textoSync, telaEntrar, telaBoasVindas, telaConta } from "./ui/conta.js";
 
 const CONTATO = { whatsapp: "https://wa.me/5544988507754", whatsappTexto: "WhatsApp: (44) 98850-7754", email: "yudaitoryu@gmail.com" };
 const $app = document.getElementById("app");
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 let P, S; // pack carregado e store de progresso
+const N = criaNuvem(); // conta opcional + sincronização (desligada sem nuvem-config.js)
 const estado = { fila: [], modo: "", aberta: false, convAtual: null, convFila: [], kanjiAba: "aprender" };
 
 function toast(msg) { const t = document.createElement("div"); t.className = "toast"; t.textContent = msg; document.body.appendChild(t); setTimeout(() => t.remove(), 2200); }
@@ -30,8 +33,31 @@ function cardsSelecionados() { const at = gruposAtivos(); return todosCards().fi
 const kanjiCard = (k) => ({ id: k.kanji, grupo: "Kanji N5", k });
 
 // ---------- roteador ----------
-const rotas = { "": home, estudo: () => sessao("estudo"), reforco: () => sessao("reforco"), conversa: conversa, kanji: () => sessao("kanji"), importar: importar, progresso: progresso };
-function vai() { const r = location.hash.replace(/^#\/?/, ""); (rotas[r] || home)(); window.scrollTo(0, 0); }
+const ctxConta = { $app, topo: (t) => topo(t), esc, toast, N };
+let esperandoConta = false; // tela de conta aberta enquanto o login ainda carrega
+const telaDeConta = (f) => () => {
+  esperandoConta = false;
+  if (!N.ativa) { location.hash = ""; return; }
+  if (N.fase === "carregando") { esperandoConta = true; $app.innerHTML = topo("Conta") + '<div class="caixa">⏳ Conectando à sua conta…</div>'; return; }
+  f(ctxConta);
+};
+const rotas = { "": home, estudo: () => sessao("estudo"), reforco: () => sessao("reforco"), conversa: conversa, kanji: () => sessao("kanji"), importar: importar, progresso: progresso,
+  entrar: telaDeConta(telaEntrar), boasvindas: telaDeConta(telaBoasVindas), conta: telaDeConta(telaConta) };
+const rotaAtual = () => location.hash.replace(/^#\/?/, "");
+function vai() { const r = rotaAtual(); (rotas[r] || home)(); window.scrollTo(0, 0); }
+// mudanças da conta/sincronização: atualiza o selo de status e as telas que mostram o estado
+N.ouvir((tipo) => {
+  if (tipo === "sync") { document.querySelectorAll("[data-sync]").forEach((el) => (el.textContent = textoSync(N))); return; }
+  if (!P) return;
+  const r = rotaAtual();
+  if (tipo === "fase") {
+    if (N.fase === "carregando") { if (r === "") vai(); return; }
+    if (r === "entrar" && (N.fase === "ativar" || N.fase === "reaceitar")) location.hash = "#/boasvindas";
+    else if (r === "entrar" && N.fase === "ativa") { toast("Conectado! Seu progresso está sincronizando ☁️"); location.hash = ""; }
+    else if (r === "" || r === "conta" || esperandoConta) vai();
+  }
+  if (tipo === "progresso" && (r === "" || r === "progresso")) vai();
+});
 window.addEventListener("hashchange", vai);
 
 function topo(titulo) { return '<div class="topo"><button class="voltar" aria-label="Voltar" onclick="location.hash=\'\'">←</button><h1>' + esc(titulo) + "</h1></div>"; }
@@ -51,10 +77,11 @@ function home() {
     (m.modos.conversacao ? item("conversa", "💬", nm.conversacao || "Conversação", "Responda perguntas em voz alta ou de cabeça", P.frases.length + " frases") : "") +
     (m.modos.kanji ? item("kanji", "🈁", nm.kanji || "Kanji", "Kanji decorado aparece nas frases da conversação", kd + "/" + P.kanji.length) : "") +
     "</div>" +
+    '<div class="nuvem">' + blocoHome(N, esc) + "</div>" +
     '<div class="linha"><button class="bt" data-ir="importar">📥 Importar .apkg</button><button class="bt" data-ir="progresso">📊 Progresso e backup</button></div>' +
     '<div class="contato"><h2>Sugestões, feedbacks e parcerias:</h2><p><a href="' + CONTATO.whatsapp + '" target="_blank" rel="noopener">' + CONTATO.whatsappTexto + '</a></p><p><a href="mailto:' + CONTATO.email + '">' + CONTATO.email + "</a></p></div>" +
     '<div class="apoio" id="apoio"><b>Me apoie a continuar melhorando:</b><div class="pix"><span>Pix (celular): (44) 98850-7754</span><button class="bt-copia" id="btCopia" data-chave="44988507754">Copiar chave</button></div><small id="copiaMsg" aria-live="polite">Qualquer valor já ajuda 🧡</small></div>' +
-    '<div class="rodape">Criado por Daniel Isamu · Yūdai Cards</div>';
+    '<div class="rodape">Criado por Daniel Isamu · Yūdai Cards · <a href="privacidade.html" id="linkPrivacidade">Política de Privacidade</a></div>';
   document.getElementById("btCopia").onclick = async (e) => {
     const chave = e.currentTarget.dataset.chave; let ok = false;
     try { await navigator.clipboard.writeText(chave); ok = true; } catch {
@@ -187,8 +214,9 @@ function revela() {
 // Cria cards de Estudo com a pergunta e cada resposta, e devolve ao Estudo os cards do baralho ligados à frase.
 function adicionaAoEstudo(f) {
   const novos = [{ id: "fr:" + f.id + ":p", frase: f.id, ...f.pergunta }, ...f.respostas.map((r, i) => ({ id: "fr:" + f.id + ":r" + i, frase: f.id, ...r }))];
-  for (const n of novos) if (!S.dados.extras.some((x) => x.id === n.id)) S.dados.extras.push(n);
-  for (const id of f.cards || []) { const r = S.dados.cards[id]; if (r && r.m) { r.m = false; r.eAntes = null; } }
+  const agora = Date.now();
+  for (const n of novos) if (!S.dados.extras.some((x) => x.id === n.id)) S.dados.extras.push({ ...n, em: agora });
+  for (const id of f.cards || []) { const r = S.dados.cards[id]; if (r && r.m) { r.m = false; r.eAntes = null; r.t = agora; } }
   if (S.dados.grupos && !S.dados.grupos.includes("Da conversação")) S.dados.grupos.push("Da conversação");
   S.salva(); toast(novos.length + " cards foram para o Estudo");
 }
@@ -276,7 +304,8 @@ document.addEventListener("keydown", (e) => {
     P = await carregaPack(info.caminho);
     S = criaStore(P.manifesto.id);
     document.title = "Yūdai Cards · " + P.manifesto.nome;
-    window.YC = { P, S }; // para testes e depuração
+    window.YC = { P, S, N }; // para testes e depuração
     vai();
+    N.iniciar(S); // carrega o Firebase só se houver configuração; o app já está na tela
   } catch (e) { $app.innerHTML = '<div class="caixa erro">Não consegui abrir o app: ' + esc(e.message) + "</div>"; }
 })();
